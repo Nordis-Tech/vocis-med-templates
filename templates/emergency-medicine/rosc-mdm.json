@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "id": "rosc-mdm",
+ "name": "ROSC MDM",
+ "trigger": "insert rosc mdm",
+ "section": "assessment",
+ "body": "Per EMS report, patient [was found down/had witnessed arrest]. Approximate downtime prior to compressions: [downtime]. Initial Rhythm: [initial rhythm], ROSC was achieved and patient was transported to hospital, upon arrival patient was ventilated and oxygenated via BVM and then through endotracheal tube after intubation. The patient was placed on a levophed drip and resuscitated. Cardiac arrest was likely secondary to [suspected cause]. Critical care time spent > 30 minutes in coordination of efforts for ROSC resuscitation. Patient admitted to ICU.",
+ "field_hints": {
+  "1": [
+   "down for",
+   "downtime of",
+   "minutes before compressions"
+  ],
+  "3": [
+   "secondary to",
+   "likely due to",
+   "caused by"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#ROSC_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

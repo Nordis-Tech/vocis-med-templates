@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "abscess-mdm",
+ "name": "Abscess MDM",
+ "trigger": "insert abscess mdm",
+ "section": "assessment",
+ "body": "This patient presents with a painful fluid pocket with fluctuance and surrounding induration and erythema, concerning for an abscess of [abscess location]. The abscess was anesthetized with lidocaine and then I&D was performed with deloculation and purulence was expressed. There is no lymphangitic spread visible. Low concern for osteomyelitis. Patient is not immunocompromised, and there is no bullae, pain out of proportion, or rapid progression concerning for necrotizing fasciitis. Patient to be discharged home with bactrim and keflex with follow up with their PMD.",
+ "field_hints": {
+  "0": [
+   "abscess of",
+   "abscess on",
+   "located on"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Abscess_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

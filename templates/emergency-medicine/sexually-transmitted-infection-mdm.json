@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "sexually-transmitted-infection-mdm",
+ "name": "Sexually Transmitted Infection MDM",
+ "trigger": "insert sexually transmitted infection mdm",
+ "section": "assessment",
+ "body": "This patient presents with [dysuria/vaginal discharge/penile discharge] and a history consistent with possible STI. Differential includes simple cystitis, pyelonephritis, epididymitis. Based on history and physical no signs of PID, epididymitis or orchitis, or pyelonephritis at this time. Will send UA and empirically treat for gonorrhea/chlamydia with IM CTX and PO doxycycline.",
+ "field_hints": {
+  "0": [
+   "burning with urination",
+   "painful urination"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#STD_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

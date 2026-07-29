@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "id": "vaginal-bleeding-pregnant-mdm",
+ "name": "Vaginal Bleeding (Pregnant) MDM",
+ "trigger": "insert vaginal bleeding pregnant mdm",
+ "section": "assessment",
+ "body": "This pregnant patient presents with vaginal bleeding in the first trimester. Differential includes ectopic, IUP, threatened/inevitable abortion, along with completed abortion. Patient without a history of coagulopathy or infectious symptoms. Doubt alternate acute emergent pathology. Patient is [Rho + so Rho gam is not indicated/Rho - so Rho gam was given]. Patient with TVUS that showed [TVUS findings].",
+ "field_hints": {
+  "0": [
+   "rh positive",
+   "rh negative",
+   "rhogam"
+  ],
+  "1": [
+   "ultrasound showed",
+   "transvaginal ultrasound",
+   "tvus showed"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Vaginal_bleeding_pregnant_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

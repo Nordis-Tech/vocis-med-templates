@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "swollen-eye-mdm",
+ "name": "Swollen Eye MDM",
+ "trigger": "insert swollen eye mdm",
+ "section": "assessment",
+ "body": "[age]-year-old patient presenting with swollen eye. Otherwise well-appearing. No history of trauma. No urticarial rash to suggest allergic reaction. No airway swelling, wheezing, vomiting/diarrhea, or tachycardia/hypotension to suggest anaphylaxis. No proptosis, vision change, or pain with EOM to suggest orbital cellulitis. Ddx includes allergic reaction vs. preseptal cellulitis. Will treat empirically with antibiotics and antihistamines. Discussed need for outpatient follow-up and return precautions for signs/symptoms of orbital cellulitis or anaphylaxis.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Swollen_Eye_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

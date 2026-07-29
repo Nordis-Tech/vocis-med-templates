@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "id": "drug-intoxication-mdm",
+ "name": "Drug Intoxication MDM",
+ "trigger": "insert drug intoxication mdm",
+ "section": "assessment",
+ "body": "Patient presents with agitation, diaphoresis, mydriasis, and tachycardia concerning for sympathomimetic toxicity. Patient maintained their airway. Given clinical picture have low suspicion for thyroid storm, malignant hyperthermia, serotonin syndrome, anticholinergic toxicity, NMS, sepsis, hypothyroidism. Symptoms treated with ativan. Patient denies suicidal intention or coingestion. Patient offered transfer to rehab facility but declined. Patient observed until clinically sober.\nPatient presents with AMS, pinpoint pupils, decreased respiratory drive concerning for opioid ingestion, patient responded well to narcan. Given work up, history, and exam patient likely had opioid overdose/intoxication, less likely intracranial bleed, sepsis, other coingestion, stroke. Patient denies suicidal intention or coingestion. Patient offered transfer to rehab facility but declined. Patient observed for [observation duration] and was clinically sober at time of discharge. Safe ride home was arranged with [ride provider]. Patient discharged with prescription for narcan.",
+ "field_hints": {
+  "0": [
+   "observed for",
+   "hours"
+  ],
+  "1": [
+   "ride home with",
+   "picked up by",
+   "safe ride"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Drug_intoxication_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

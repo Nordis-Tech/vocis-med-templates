@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "syncope-low-risk-mdm",
+ "name": "Syncope (Low Risk) MDM",
+ "trigger": "insert syncope low risk mdm",
+ "section": "assessment",
+ "body": "Given history, exam and workup, low suspicion for HF, ICH (no trauma, headache), seizure (no witnessed seizure like activity, no postictal period, tongue laceration, bladder incontinence), stroke (no focal neuro deficits), HOCM (no murmur, family history of sudden death), ACS (neg troponin, no anginal pain), aortic dissection (no chest pain), malignant arrhythmia on ekg or any family history of sudden death, or GI bleed (stable hgb). Low suspicion for PE given normal vital signs, absence of chest pain or dyspnea, no evidence of DVT, no recent surgery/immobilization. Based on canadian syncope rule, patient is low risk and well appearing here, plan to discharge the patient home with PMD follow up.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Syncope_low_risk_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

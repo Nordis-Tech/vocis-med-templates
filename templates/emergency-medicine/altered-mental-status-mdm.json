@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "altered-mental-status-mdm",
+ "name": "Altered Mental Status MDM",
+ "trigger": "insert altered mental status mdm",
+ "section": "assessment",
+ "body": "This patient presents with altered mental status, concerning for [suspected etiology]. Labs and exam were inconsistent with toxic metabolic etiologies such as electrolyte disturbances (Na/Ca), hypoglycemia, and uremia; acidosis states, infection (i.e. Sepsis). History and exam make toxidromes of intoxication or withdrawal, hypoxemia or hypercarbia, liver disease or failure causing hepatic encephalopathy, endocrine emergencies (hyper/hypothyroidism, adrenal insufficiency), seizure, trauma, intracranial bleeds or ischemic stroke less likely.",
+ "field_hints": {
+  "0": [
+   "concerning for",
+   "secondary to",
+   "likely due to"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#AMS_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

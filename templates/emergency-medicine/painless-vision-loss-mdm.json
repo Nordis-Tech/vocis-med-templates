@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "painless-vision-loss-mdm",
+ "name": "Painless Vision Loss MDM",
+ "trigger": "insert painless vision loss mdm",
+ "section": "assessment",
+ "body": "Given history of flashers and floaters with acute visual acuity loss and ocular ultrasound findings, presentation is concerning for Retinal Detachment vs Vitreous Hemorrhage vs Posterior Vitreous Detachment. Given vision loss is painless I have low suspicion for normally painful syndromes such as Corneal Abrasion/Ulcer, Complex Migraine, Globe Rupture, Acute Angle Glaucoma, Uveitis, Endophthalmitis, Iritis. Additionally, given presentation I have low suspicion for other painless syndromes such as Amaurosis Fugax, CRAO, CRVO, or Stroke.\nGiven history of painless vision loss and exam with afferent pupillary defect and significantly reduced visual acuity presentation is concerning for CRAO vs CRVO. Vision is unilateral with no other focal neuro deficits so doubt stroke, patient exam and history make retinal detachment, vitreous hemorrhage, posterior vitreous detachment lower on differential. Given painless vision loss low suspicion for normally painful syndromes such as corneal abrasion/ulcer, complex migraine, globe rupture, acute angle closure glaucoma, optic neuritis, temporal arteritis, uveitis, endophthalmitis, iritis.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Vision_loss_painless_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

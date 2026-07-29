@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "hyperglycemia-mdm",
+ "name": "Hyperglycemia MDM",
+ "trigger": "insert hyperglycemia mdm",
+ "section": "assessment",
+ "body": "This patient presenting with apparent acute hyperglycemia. Considered DKA versus HHS, sepsis as possible etiologies of the patient's current presentation. However, given the current history & physical, including current lab values, the current presentation is consistent with acute, asymptomatic hyperglycemia with no signs of DKA or HHS. Patient non toxic appearing with no signs of infection or ischemia. Patient advised to follow up with PMD for better blood sugar control.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Hyperglycemia_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

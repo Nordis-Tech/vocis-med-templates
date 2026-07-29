@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "peds-otitis-media-mdm",
+ "name": "Otitis Media (Peds) MDM",
+ "trigger": "insert peds otitis media mdm",
+ "section": "assessment",
+ "body": "Well-appearing patient with symptoms/signs consistent with acute otitis media. No evidence of mastoiditis, sinusitis and patient at baseline mental status making intracranial abscess, meningitis, or other intracranial process unlikely. Symptoms are also not consistent with more concerning sepsis or focal bacterial infection. Patient is tolerating POs and able to take medications as an outpatient. Pain controlled in emergency room and parents instructed on outpatient pain control. Parents given strict return precautions and agreed with assessment and plan. Antibiotics [antibiotic plan].",
+ "field_hints": {
+  "0": [
+   "amoxicillin",
+   "prescribed",
+   "watchful waiting"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Otitis_Media",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "av-fistula-hemorrhage-mdm",
+ "name": "AV Fistula Hemorrhage MDM",
+ "trigger": "insert av fistula hemorrhage mdm",
+ "section": "assessment",
+ "body": "Patient presented with bleeding over their fistula site which was controlled with [hemostasis method]. This patient's fistula did not display overt characteristics of Infection, Aneurysm, Vascular Insufficiency, Outflow/Inflow Obstruction or other emergent problem.",
+ "field_hints": {
+  "0": [
+   "controlled with",
+   "hemostasis",
+   "pressure applied"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#AVF_hemorrhage_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

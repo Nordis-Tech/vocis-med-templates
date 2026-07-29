@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "id": "peds-viral-upper-respiratory-infection-mdm",
+ "name": "Viral Upper Respiratory Infection (Peds) MDM",
+ "trigger": "insert peds viral uri mdm",
+ "section": "assessment",
+ "body": "[age] y/o child who is [UTD/not UTD] on childhood vaccines presenting with cough, nasal congestion, fever and fussiness. Patient was given antipyretic with resolution of fever and improvement in vital signs. Exam without evidence of pharyngitis, acute otitis media, meningeal signs (neck stiffness, non-blanching maculopapular rash, Brudzinski or Kernig sign) or Kawasaki disease (bilateral conjunctivitis, mucosal lesions, cervical adenopathy or extremity changes). Viral respiratory panel negative for SARS-COVID 19, RSV, Influenza A/B. Parents were instructed appropriate hydration and alternating Tylenol and Motrin (if > 6 months of age). Strict ED return precautions were provided.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "up to date",
+   "immunizations",
+   "vaccinations"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Viral_URI",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

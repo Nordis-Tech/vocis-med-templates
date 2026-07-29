@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "acute-otitis-media-mdm",
+ "name": "Acute Otitis Media MDM",
+ "trigger": "insert otitis media mdm",
+ "section": "assessment",
+ "body": "Exam and history most consistent with AOM. I have a low suspicion at this time for mastoiditis, malignant otitis externa, herpes or ramsey hunt syndrome, or retained foreign body. Will give wait and see prescription for amoxicillin. If symptoms worsen or persist for 48-72 hours then pt to fill the prescription. Cautious return precautions discussed w/ full understanding.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Acute_Otitis_media_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

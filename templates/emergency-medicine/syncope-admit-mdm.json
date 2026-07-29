@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "syncope-admit-mdm",
+ "name": "Syncope (Admit) MDM",
+ "trigger": "insert syncope admit mdm",
+ "section": "assessment",
+ "body": "This patient presents with symptoms consistent with syncope, most likely due to [suspected cause]. Differential diagnosis includes reflexive syncope (vasovagal). Low suspicion for orthostatic syncope given lack of dehydration, no evidence of acute life threatening hemorrhage (stable hgb). Presentation not consistent with seizures given short time course, no postictal state, no seizure activity. Low suspicion for acute neurologic catastrophes to include ICH given lack of trauma, risk factors for bleeding, or stroke given no focal neuro deficits. Low suspicion for vascular catastrophes to include PE, thoracic aortic dissection, AAA rupture. Presentation not consistent with acute life threatening arrhythmia, structural heart disease, electrical conduction abnormalities, or ACS (HEART score: [HEART score]). However, given age, cardiovascular risk factors, history & physical, will workup and admit to telemetry.",
+ "field_hints": {
+  "0": [
+   "due to",
+   "most likely",
+   "secondary to"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Syncope_-_admit_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

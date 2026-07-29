@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "hyponatremia-mdm",
+ "name": "Hyponatremia MDM",
+ "trigger": "insert hyponatremia mdm",
+ "section": "assessment",
+ "body": "Patient found to be hyponatremic to [sodium level]. Patient mentating normally. Patient not hypovolemic so doubt extra renal losses such as GI losses, burns, 3rd spacing, or diuretic use. Labs are not consistent with adrenal insufficiency. Patient euvolemic on exam so likely cause is SIADH. Patient not hypervolemic on exam with no history of CHF, cirrhosis, nephrotic syndrome, no acute renal failure.",
+ "field_hints": {
+  "0": [
+   "sodium of",
+   "sodium was",
+   "na of"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Hyponatremia_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

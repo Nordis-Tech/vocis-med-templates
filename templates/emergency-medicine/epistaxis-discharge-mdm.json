@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "epistaxis-discharge-mdm",
+ "name": "Epistaxis (Discharge) MDM",
+ "trigger": "insert epistaxis discharge mdm",
+ "section": "assessment",
+ "body": "This [age] patient presents with likely anterior epistaxis, which appears to have resolved. There are no risk factors for bleeding disorders and the patient is hemodynamically stable. No evidence of anemia. Patient discharged with nasal gel.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Epistaxis",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

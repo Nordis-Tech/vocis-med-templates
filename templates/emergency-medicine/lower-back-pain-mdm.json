@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "lower-back-pain-mdm",
+ "name": "Lower Back Pain MDM",
+ "trigger": "insert lower back pain mdm",
+ "section": "assessment",
+ "body": "This patient presents with back pain most consistent with [suspected diagnosis]. Differential diagnoses includes lumbago versus musculoskeletal spasm / strain versus sciatica. Less likely sciatica as straight leg raise test was negative. No back pain red flags on history or physical. Presentation not consistent with malignancy (lack of history of malignancy, lack of B symptoms), fracture (no trauma, no bony tenderness to palpation), cauda equina (no bowel or urinary incontinence/retention, no saddle anesthesia, no distal weakness), AAA, viscus perforation, osteomyelitis or epidural abscess (no IVDU, vertebral tenderness), renal colic, pyelonephritis (afebrile, no CVAT, no urinary symptoms). Given the clinical picture, no indication for imaging at this time.",
+ "field_hints": {
+  "0": [
+   "consistent with",
+   "most likely",
+   "suspect"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Lower_back_pain_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

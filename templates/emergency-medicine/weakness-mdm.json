@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "weakness-mdm",
+ "name": "Weakness MDM",
+ "trigger": "insert weakness mdm",
+ "section": "assessment",
+ "body": "This patient presents with generalized weakness and fatigue likely secondary to dehydration. Suspect acute kidney injury of prerenal origin. Doubt intrinsic renal dysfunction or obstructive nephropathy. Considered alternate etiologies of the patient's symptoms including infectious processes, severe metabolic derangements or electrolyte abnormalities, ischemia/ACS, heart failure, and intracranial/central processes but think these are unlikely given the history and physical exam.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Weakness_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

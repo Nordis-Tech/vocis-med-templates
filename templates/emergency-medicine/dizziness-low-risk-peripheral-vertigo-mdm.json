@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "dizziness-low-risk-peripheral-vertigo-mdm",
+ "name": "Dizziness (Low-risk Peripheral Vertigo) MDM",
+ "trigger": "insert peripheral vertigo mdm",
+ "section": "assessment",
+ "body": "This patient presents with dizziness, most consistent with a peripheral cause, likely BPPV. No history of recent infection so doubt vestibular neuritis. History not consistent with Meniere's disease. No history of trauma. No red flag features for central vertigo to include gradual onset, vertical/bidirectional or non-fatigable nystagmus, focal neurologic findings on exam (including inability to ambulate, ataxia, dysmetria). Presentation not consistent with an acute CNS infection, vertebral basilar artery insufficiency, cerebellar hemorrhage or infarction, intracranial mass or bleed.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Dizziness_-_low_risk_peripheral_vertigo_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

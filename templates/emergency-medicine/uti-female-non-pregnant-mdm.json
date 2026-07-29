@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "uti-female-non-pregnant-mdm",
+ "name": "UTI (Female, Non-pregnant) MDM",
+ "trigger": "insert uti female mdm",
+ "section": "assessment",
+ "body": "This patient presents with symptoms consistent with acute uncomplicated cystitis. No systemic symptoms. Not septic. Well appearing. Low suspicion for acute pyelonephritis given lack of fever, CVAT, or systemic features. Low suspicion for kidney stone or infected stone. Upreg negative so doubt ectopic pregnancy. Low suspicion for ovarian torsion, PID, or appendicitis.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#UTI_Female_nonpregnant_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

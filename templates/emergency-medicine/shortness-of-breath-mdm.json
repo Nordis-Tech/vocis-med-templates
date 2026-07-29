@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "shortness-of-breath-mdm",
+ "name": "Shortness Of Breath MDM",
+ "trigger": "insert shortness of breath mdm",
+ "section": "assessment",
+ "body": "This patient presents with dyspnea, most likely secondary to [suspected etiology]. Presentation not consistent with acute cardiac etiologies to include ACS (non ischemic EKG, unremarkable trop), CHF, pericardial effusion / tamponade. Presentation not consistent with acute respiratory etiologies to include acute PE (Wells low risk), pneumothorax, asthma, COPD exacerbation, allergic etiologies, or infectious etiologies such as PNA. Presentation also not consistent with non-cardiopulmonary causes to include toxidromes, metabolic etiologies such as acidemia or electrolyte derangements, sepsis, neurologic causes (i.e. demyelinating diseases).",
+ "field_hints": {
+  "0": [
+   "secondary to",
+   "most likely due to",
+   "caused by"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#SOB_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

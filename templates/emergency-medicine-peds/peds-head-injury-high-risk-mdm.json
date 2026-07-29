@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "id": "peds-head-injury-high-risk-mdm",
+ "name": "Head Injury, High Risk (Peds) MDM",
+ "trigger": "insert peds head injury high risk mdm",
+ "section": "assessment",
+ "body": "[age] y/o patient presenting with very concerning story for a serious intracranial injury. Unable to clear patient with PECARN rules given that HPI and exam were notable for [high-risk features]. Will obtain CT imaging of head & neck to rule out intracranial injury or C-spine injury. Patient is protecting their airway and otherwise has an unremarkable secondary trauma survey. C-collar in place. CT imaging shows [CT findings].\nNeurosurgery emergently consulted. [Patient admitted for overnight observation given persistent neurologic deficits/Patient observed in ER for 4-6 hours, C-collar removed and was discharged home with close PMD follow up].",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "loss of consciousness",
+   "gcs",
+   "vomiting",
+   "altered mental status"
+  ],
+  "2": [
+   "ct showed",
+   "ct shows",
+   "ct was"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Head_Injury_-_High_Risk",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

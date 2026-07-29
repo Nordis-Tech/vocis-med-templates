@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "laceration-mdm",
+ "name": "Laceration MDM",
+ "trigger": "insert laceration mdm",
+ "section": "assessment",
+ "body": "Wound inspected under direct bright light with good visualization. Area with linear laceration across soft tissue through adipose without exposure of muscle belly or tendon. No overt foreign body. Area hemostatic. Neurovascular exam congruent with above. Area extensively irrigated with sterile normal saline under pressure. Laceration repaired in simple fashion as below (please see procedure note for further details). Patient tolerated procedure well and neurovascular exam intact and unchanged post repair with intact distal pulses and cap refill. Cautious return precautions discussed w/ full understanding. Wound care discussed. Prompt follow up with primary care physician discussed and return for suture removal in [number] days.",
+ "field_hints": {
+  "0": [
+   "suture removal",
+   "sutures out in",
+   "days"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Laceration_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

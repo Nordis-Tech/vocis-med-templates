@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "sore-throat-mdm",
+ "name": "Sore Throat MDM",
+ "trigger": "insert sore throat mdm",
+ "section": "assessment",
+ "body": "No history of immunocompromise. Nontoxic appearance. Patient euvolemic with no trismus. No airway compromise. No change in voice, exudates, enlarged lymph nodes. Able to tolerate PO. Given History and Exam I have low suspicion for this presentation being caused by PTA, RPA, Ludwig's angina, Epiglottitis or Bacterial Tracheitis, EBV, acute HIV, or Strep throat.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Sore_throat_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

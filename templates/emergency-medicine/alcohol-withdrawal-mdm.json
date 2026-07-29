@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "id": "alcohol-withdrawal-mdm",
+ "name": "Alcohol Withdrawal MDM",
+ "trigger": "insert alcohol withdrawal mdm",
+ "section": "assessment",
+ "body": "Patient presents in alcohol withdrawal, last drink was [time since last drink] ago. Patient tachycardic with tremors and tongue fasciculations. Patient denies any tactile, auditory or visual hallucinations, AAOx3. Patient denies any history of withdrawal seizures, ICU admissions, or delirium tremens in past.\n- Patient treated with benzos here and alcohol withdrawal resolved at time of discharge, patient plans to [continue drinking/start rehab at inpatient facility].\n- Patient was persistently in withdrawal despite multiple repeated doses of benzos, plan to admit patient for alcohol withdrawal.\n- Patient devolved and had [withdrawal seizure/delirium tremens/alcoholic hallucinosis], plan to admit patient to ICU.",
+ "field_hints": {
+  "0": [
+   "last drink",
+   "last drank",
+   "hours ago",
+   "days ago"
+  ],
+  "2": [
+   "dts"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Alcohol_withdrawal_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

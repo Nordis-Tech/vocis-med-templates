@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "id": "epistaxis-intervention-mdm",
+ "name": "Epistaxis (Intervention) MDM",
+ "trigger": "insert epistaxis intervention mdm",
+ "section": "assessment",
+ "body": "This [age] patient [on anticoagulant/not on anticoagulant] presents with active epistaxis. The patient is hemodynamically stable without evidence of symptomatic anemia. Placed direct pressure, used oxymetazoline, packed with TXA, placed a rhino-rocket. Could not control bleeding despite all measures above so ENT consulted.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "blood thinner",
+   "eliquis",
+   "warfarin",
+   "xarelto"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Epistaxis",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

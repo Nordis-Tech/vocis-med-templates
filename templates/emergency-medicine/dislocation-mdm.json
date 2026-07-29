@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "id": "dislocation-mdm",
+ "name": "Dislocation MDM",
+ "trigger": "insert dislocation mdm",
+ "section": "assessment",
+ "body": "The Pt presents with acute [joint] pain after [mechanism of injury] with evidence of [joint] dislocation on XR. The Pt is otherwise well appearing without concurrent Fx, overt ligamentous tear, neurovascular injury, or compartment syndrome. [joint] was reduced at bedside with conscious sedation and post reduction Xray shows successful reduction. Patient pain was controlled and patient discharged with ortho follow up.",
+ "field_hints": {
+  "0": [
+   "shoulder",
+   "hip",
+   "elbow",
+   "finger"
+  ],
+  "1": [
+   "fell",
+   "after a fall",
+   "injured"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Dislocation_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

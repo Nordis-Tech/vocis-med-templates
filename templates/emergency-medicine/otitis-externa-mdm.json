@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "otitis-externa-mdm",
+ "name": "Otitis Externa MDM",
+ "trigger": "insert otitis externa mdm",
+ "section": "assessment",
+ "body": "Exam and history are most consistent with Otitis Externa. No diabetes or immunosuppression. Low suspicion for mastoiditis, malignant otitis externa, AOM, herpes zoster oticus. No perforated tympanic membrane, discharged with Ciprodex and patient to follow up with PMD in 1 to 2 days.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Otitis_Externa_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

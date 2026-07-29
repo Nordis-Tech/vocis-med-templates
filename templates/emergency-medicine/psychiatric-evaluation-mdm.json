@@ -1,0 +1,25 @@
+{
+ "schema_version": 1,
+ "id": "psychiatric-evaluation-mdm",
+ "name": "Psychiatric Evaluation MDM",
+ "trigger": "insert psychiatric evaluation mdm",
+ "section": "assessment",
+ "body": "This patient presents with symptoms consistent with an underlying psychiatric disorder, most likely [likely diagnosis]. Presentation not consistent with acute organic causes to include delirium, dementia or drug induced disorders (acute ingestions or withdrawal; no evidence of toxidrome). Given the H&P, I suspect this patient is [suicidal/homicidal/gravely disabled] and patient was placed on 5150. Psychiatry was consulted and continued patient's hold. Patient was medically cleared and transferred to psychiatric care.",
+ "field_hints": {
+  "0": [
+   "most likely",
+   "consistent with"
+  ],
+  "1": [
+   "danger to self",
+   "danger to others"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Psych_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

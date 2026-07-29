@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "joint-pain-mdm",
+ "name": "Joint Pain MDM",
+ "trigger": "insert joint pain mdm",
+ "section": "assessment",
+ "body": "Patient presents with [joint] joint pain. Given history, exam and workup patient likely has arthritis. I have low suspicion for fracture, dislocation, significant ligamentous injury, septic arthritis, gout flare, new autoimmune arthropathy, or gonococcal arthropathy.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Joint_pain_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

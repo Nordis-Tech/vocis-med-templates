@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "hypoglycemia-mdm",
+ "name": "Hypoglycemia MDM",
+ "trigger": "insert hypoglycemia mdm",
+ "section": "assessment",
+ "body": "This patient presents with symptoms and labs consistent with acute hypoglycemia, most likely due to [likely cause]. Considered other etiologies of acute hypoglycemia to include drugs (anti-hyperglycemics, alcohol, beta blockers, ACE-I, APAP) or drug related error (missed meal, incorrect dosing, intentional overdose), systemic illness (sepsis, acute coronary syndrome, renal / hepatic failure, adrenal insufficiency), malignancy, or post-op complications such as Gastric bypass. Presentation not consistent with other acute emergencies related to hypoglycemia.",
+ "field_hints": {
+  "0": [
+   "due to",
+   "secondary to",
+   "caused by"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Hypoglycemia_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

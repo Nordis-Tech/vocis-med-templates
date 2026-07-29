@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "id": "symptomatic-anemia-mdm",
+ "name": "Symptomatic Anemia MDM",
+ "trigger": "insert symptomatic anemia mdm",
+ "section": "assessment",
+ "body": "Patient presents for symptomatic anemia secondary to [cause of anemia]. Patient with known cause of bleeding and follow up scheduled. Given [number of units] units of blood with resolution of symptoms afterwards. Patient had no reaction to blood transfusion. Patient feels well on discharge with plan to follow up with PMD.",
+ "field_hints": {
+  "0": [
+   "secondary to",
+   "anemia due to",
+   "caused by"
+  ],
+  "1": [
+   "units of blood",
+   "units transfused",
+   "transfused"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Symptomatic_Anemia_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

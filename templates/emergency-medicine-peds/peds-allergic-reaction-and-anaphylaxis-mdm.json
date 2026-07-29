@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "id": "peds-allergic-reaction-and-anaphylaxis-mdm",
+ "name": "Allergic Reaction And Anaphylaxis (Peds) MDM",
+ "trigger": "insert peds allergic reaction mdm",
+ "section": "assessment",
+ "body": "[age] y/o patient presenting with allergic rxn/anaphylaxis likely due to [suspected allergen]. Patient presented with respiratory distress, urticaria and GI symptoms. Patient immediately received epinephrine IM, benadryl IM/IV, methylprednisolone IV, famotidine IV/PO. After receiving epi pt was tachycardic but that subsided. Patient's respiratory distress improved after medication. Given sudden onset shortness of breath considered other diagnosis including foreign body aspiration (symmetric breath sounds), asthma exacerbation (unlikely given no hx of asthma and rash as well as rapid onset), and infection (pt not febrile and symptoms improved with anaphylaxis treatment). [Will DC home with rx for epi-pen given that they have been symptom free for at least 4 hours from initial presentation; instructed to avoid offending agents and to follow up with an allergist for skin testing/Patient will be admitted given the severity of their initial presentation and since they required repeated doses of epinephrine IM or had poor response to initial treatment].",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "allergic to",
+   "reaction to",
+   "after eating",
+   "exposure to"
+  ],
+  "2": [
+   "discharge home",
+   "admit",
+   "epi-pen"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Allergic_Reaction/Anaphylaxis",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

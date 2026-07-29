@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "id": "chf-exacerbation-mdm",
+ "name": "CHF Exacerbation MDM",
+ "trigger": "insert chf exacerbation mdm",
+ "section": "assessment",
+ "body": "This is a [age] y/o [sex] patient with history of heart failure, presenting with likely acute decompensated heart failure causing volume overload and pulmonary edema. The etiology of the decompensation is not certain but is likely due to [suspected etiology]. Alternative etiologies I considered include cardiac (ACS, valvular disease, arrhythmia, myocarditis/endocarditis, dissection) however given unremarkable trop, ekg, cardiac exam have low suspicion. Also considered but low risk for respiratory cause (COPD, asthma, PE, or PNA), medication noncompliance or dietary indiscretion, alcohol or drug abuse, endocrine (thyrotoxicosis), and anemia. The patient was [given lasix and nitro and admitted for acute management of ADHF/hemodynamically stable so given lasix and discharged home with mild heart failure exacerbation, told to increase lasix dosing for 2 days and then return to normal dosing with close follow up with PMD or cardiologist].",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "male",
+   "female"
+  ],
+  "2": [
+   "due to",
+   "secondary to",
+   "precipitated by"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#CHF_exacerbation_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

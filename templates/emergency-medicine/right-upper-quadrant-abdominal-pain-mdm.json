@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "id": "right-upper-quadrant-abdominal-pain-mdm",
+ "name": "Right Upper Quadrant Abdominal Pain MDM",
+ "trigger": "insert right upper quadrant pain mdm",
+ "section": "assessment",
+ "body": "[age] y/o patient with RUQ abdominal pain, consistent with [suspected diagnosis]. Abdominal exam without peritoneal signs. No evidence of acute abdomen at this time. Well appearing. Given RUQ US findings patient likely has [biliary colic with no signs of acute cholecystitis or cholangitis/cholecystitis with no signs of cholangitis, patient given ceftriaxone and flagyl, surgery consulted and patient to be admitted]. Less likely to represent acute pancreatitis (neg lipase), PUD (including gastric perforation), acute infectious processes (pneumonia, hepatitis, pyelonephritis), atypical appendicitis, vascular catastrophe, bowel obstruction or viscus perforation, or acute coronary syndrome. Presentation not consistent with other acute, emergent causes of abdominal pain at this time.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "consistent with",
+   "most likely",
+   "suspect"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#RUQ_abdominal_pain_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

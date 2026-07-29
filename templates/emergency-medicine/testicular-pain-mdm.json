@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "testicular-pain-mdm",
+ "name": "Testicular Pain MDM",
+ "trigger": "insert testicular pain mdm",
+ "section": "assessment",
+ "body": "The patient is suffering from testicular pain, but based on the history, exam, and work up, I do not suspect that the patient has testicular torsion, abscess, severe cellulitis, Fournier's gangrene, orchitis, epididymitis, inguinal hernia or other emergent cause.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Testicular_Pain_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

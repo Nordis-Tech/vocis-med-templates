@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "vaginal-bleeding-non-pregnant-mdm",
+ "name": "Vaginal Bleeding (Non-pregnant) MDM",
+ "trigger": "insert vaginal bleeding mdm",
+ "section": "assessment",
+ "body": "Patient presents with vaginal bleeding likely secondary to fibroids or other non-emergent cause of abnormal uterine bleeding such as anovulatory cycle. Based on History, Exam, and ED Workup patient's presentation not consistent with ectopic pregnancy, molar pregnancy, life-threatening coagulopathy, trauma, serious bacterial infection. Patient given [provera taper/OCPs] and will follow up with OBGYN.",
+ "field_hints": {
+  "0": [
+   "birth control",
+   "oral contraceptive",
+   "medroxyprogesterone"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Vaginal_Bleeding_non_pregnant_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "allergic-rash-mdm",
+ "name": "Allergic Rash MDM",
+ "trigger": "insert allergic rash mdm",
+ "section": "assessment",
+ "body": "This patient presents with symptoms consistent with acute hypersensitivity reaction, likely acute allergic reaction. Presentation not consistent with acute anaphylaxis (lack of pulmonary, dermatologic, cardiovascular or GI symptoms, lack of hypotension or exposure to known allergen), angioedema, serum sickness (no recent drug exposure, lacks fevers, arthralgias). No evidence of airway compromise or shock at this time. Patient improved with H1/H2 blockers, steroids. No need for epinephrine. Prescribed patient EpiPen Rx, and patient to keep food diary, and to follow up with PMD for allergy testing.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Allergic_rash_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

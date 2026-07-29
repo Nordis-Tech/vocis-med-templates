@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "skin-infection-mdm",
+ "name": "Skin Infection MDM",
+ "trigger": "insert skin infection mdm",
+ "section": "assessment",
+ "body": "This patient presents with initial presentation of local erythema, warmth, swelling concerning for cellulitis. Sensitivity/pain to light touch around the erythematous area. No lymphangitic spread visible and no fluid pockets or fluctuance concerning for abscess noted. Low concern for osteomyelitis or DVT. No immune compromise, bullae, pain out of proportion, or rapid progression concerning for necrotizing fasciitis. Patient to be discharged home with keflex with follow up with their PMD.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Skin_infection_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

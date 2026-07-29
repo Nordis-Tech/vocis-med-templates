@@ -1,0 +1,39 @@
+{
+ "schema_version": 1,
+ "id": "fracture-mdm",
+ "name": "Fracture MDM",
+ "trigger": "insert fracture mdm",
+ "section": "assessment",
+ "body": "The Pt was found to have a closed [fracture location] fracture on XR. The Pt is otherwise well appearing, hemodynamically stable, and shows no evidence of neurovascular injury or compartment syndrome. Patient was placed in [immobilization type] by ortho and will follow up with [ortho/PMD for ortho referral].\nThe Pt presents with an acute open [fracture location] fracture after [mechanism of injury]. The Pt is otherwise neurovascularly intact without evidence of compartment syndrome or hemodynamic instability. Patient received empiric Ancef and orthopedics was consulted who reduced the fracture under conscious sedation and placed in splint with plan to admit patient for likely orthopedic operation.",
+ "field_hints": {
+  "0": [
+   "closed fracture",
+   "fracture of"
+  ],
+  "1": [
+   "splint",
+   "cast",
+   "sling",
+   "placed in"
+  ],
+  "2": [
+   "orthopedics",
+   "primary care"
+  ],
+  "3": [
+   "open fracture"
+  ],
+  "4": [
+   "fell",
+   "fall",
+   "mechanism"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Fracture_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

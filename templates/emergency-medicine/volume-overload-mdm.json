@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "volume-overload-mdm",
+ "name": "Volume Overload MDM",
+ "trigger": "insert volume overload mdm",
+ "section": "assessment",
+ "body": "Patient presents for swelling and shortness of breath and found to be volume overloaded on exam likely secondary to [renal failure/heart failure/nephrotic syndrome/cirrhosis] based on history, exam, and work up. Patient was [given lasix/given lasix, nephrology consulted and patient was dialyzed]. Patient admitted for volume overload.",
+ "field_hints": {
+  "1": [
+   "furosemide",
+   "diuresed"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Volume_overload_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

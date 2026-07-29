@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "panic-attack-and-anxiety-mdm",
+ "name": "Panic Attack And Anxiety MDM",
+ "trigger": "insert panic attack mdm",
+ "section": "assessment",
+ "body": "This patient presents with symptoms consistent with acute anxiety reaction / panic attack. Low suspicion for acute cardiopulmonary process including ACS, PE, or thoracic aortic dissection. Denies any ingestions or any other medical complaints. No evidence of alcohol withdrawal symptoms. Given history and physical presentation not consistent with overt toxidrome, ingestion. Presentation not consistent with a medical emergency at this time. No acute indication for psychiatric consultation (without SI/HI, AH/VH). Cautious return precautions discussed with full understanding.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Panic_attack/anxiety_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "id": "stroke-mdm",
+ "name": "Stroke MDM",
+ "trigger": "insert stroke mdm",
+ "section": "assessment",
+ "body": "This patient presents with symptoms concerning for acute CVA versus TIA. Other items on the differential include dissection, AMI, hypoglycemia or other metabolic derangement such as hepatic/uremic encephalopathy, medication side effect, or post-ictal Todd's paralysis. However, presentation most concerning for a CVA. EKG without evidence of STEMI or ischemia, labs with no hypoglycemia, metabolic derangements, and clinical picture does not suggest other stroke mimic. CT head showed [CT head findings]. CTA head and neck showed [CTA head and neck findings]. Per neuro [neurology recommendations].",
+ "field_hints": {
+  "0": [
+   "ct head showed",
+   "ct showed",
+   "head ct"
+  ],
+  "1": [
+   "cta showed",
+   "cta head and neck",
+   "angiogram"
+  ],
+  "2": [
+   "per neuro",
+   "neurology recommends",
+   "neuro recommends"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Stroke_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

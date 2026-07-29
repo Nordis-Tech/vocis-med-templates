@@ -1,0 +1,23 @@
+{
+ "schema_version": 1,
+ "id": "peds-abdominal-pain-3-months-3-years-mdm",
+ "name": "Abdominal Pain, 3 Months - 3 Years (Peds) MDM",
+ "trigger": "insert peds toddler abdominal pain mdm",
+ "section": "assessment",
+ "body": "[age] y/o child presenting with abdominal pain +/- vomiting and fevers. Vitals are within normal limits, patient is non-toxic and tolerated PO. Less likely Intussusception given reassuring ultrasound, no hx of bloody stool, no asymptomatic periods between episodes, no lethargy or palpable mass. Meckel's diverticulum is possible but would be atypical without a reported history of rectal bleeding. Volvulus and malrotation is unlikely given otherwise well-appearing patient without rigid/distended abdomen. I have low suspicion for appendicitis, torsion, HSP (no palpable purpura) and UTI (reassuring UA). Parents were notified that intussusception could potentially still be the source of the pain despite having a reassuring ultrasound on this visit. Should the patient appear to be in pain once again they were told to immediately return to ED again.",
+ "field_hints": {
+  "0": [
+   "month old",
+   "months old",
+   "year old",
+   "years old"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Abdominal_Pain_%28_3_months_-_3_years%29",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

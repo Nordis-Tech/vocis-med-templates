@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "id": "rash-mdm",
+ "name": "Rash MDM",
+ "trigger": "insert rash mdm",
+ "section": "assessment",
+ "body": "This patient who presents with rash for [duration], consistent with [suspected diagnosis]. History and exam findings not consistent with dangerous etiologies of rash such as SJS/TEN, or secondary dangerous causes such as petechial rashes from thrombocytopenia or rickettsial infections. Rash does not appear urticarial with no signs of anaphylaxis either. Plan at this time is to treat symptomatically, instruct to follow up with PCP or derm PRN.",
+ "field_hints": {
+  "0": [
+   "days",
+   "weeks",
+   "since"
+  ],
+  "1": [
+   "consistent with",
+   "most likely",
+   "looks like"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Rash_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

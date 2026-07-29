@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "subconjunctival-hemorrhage-mdm",
+ "name": "Subconjunctival Hemorrhage MDM",
+ "trigger": "insert subconjunctival hemorrhage mdm",
+ "section": "assessment",
+ "body": "Presentation consistent with subconjunctival hemorrhage.\nGiven history and exam I have low suspicion for corneal abrasion or ulcer, globe rupture, uveitis, HSV keratitis, Endophthalmitis, Retinal Detachment, Angle Closure Glaucoma, Foreign Body, hyphema.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Subconjunctival_hemorrhage_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

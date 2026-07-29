@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "corneal-abrasion-mdm",
+ "name": "Corneal Abrasion MDM",
+ "trigger": "insert corneal abrasion mdm",
+ "section": "assessment",
+ "body": "The Pt presents with [eye complaint] likely due to a corneal abrasion seen on fluorescein staining of eye. The Pt is otherwise well-appearing without evidence of retained foreign body, corneal ulcer, globe rupture, or superimposed infection. Prescribed antibiotics and instructed the Pt to follow up closely with ophthalmology and avoid wearing contacts.",
+ "field_hints": {
+  "0": [
+   "eye pain",
+   "foreign body sensation"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Corneal_Abrasion_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

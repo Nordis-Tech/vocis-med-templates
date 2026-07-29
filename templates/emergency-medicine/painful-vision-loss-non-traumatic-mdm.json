@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "painful-vision-loss-non-traumatic-mdm",
+ "name": "Painful Vision Loss (Non-traumatic) MDM",
+ "trigger": "insert painful vision loss mdm",
+ "section": "assessment",
+ "body": "Patient presents with nontraumatic painful, unilateral vision loss for which the initial differential is optic neuritis, temporal arteritis, acute angle closure glaucoma, endophthalmitis, and uveitis. [Given patient had increased IOP and concerning ocular exam likely cause is acute angle closure glaucoma. No foreign body sensation or FB on exam so doubt corneal abrasion\\/ulcer. No recent eye trauma or suspected microtrauma with no signs of inflammation or injection with no significant photophobia so doubt globe rupture, uveitis, endophthalmitis. History, physical, and work up with low suspicion for temporal arteritis, optic neuritis, complex migraine, or stroke./Given patient had pain with eye movement, and positive APD, I have high suspicion for optic neuritis. Normal IOP so doubt acute angle closure glaucoma. No foreign body sensation or FB on exam so doubt corneal abrasion\\/ulcer. No recent eye trauma or suspected microtrauma with no signs of inflammation or injection with no significant photophobia so doubt globe rupture, uveitis, endophthalmitis. History, physical, and work up with low suspicion for temporal arteritis, complex migraine, or stroke.]",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Painful_vision_loss_nontraumatic_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

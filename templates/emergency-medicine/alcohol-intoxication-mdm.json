@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "alcohol-intoxication-mdm",
+ "name": "Alcohol Intoxication MDM",
+ "trigger": "insert alcohol intoxication mdm",
+ "section": "assessment",
+ "body": "Patient presents with altered mental status likely secondary to EtOH intoxication. Patient maintained his airway, and metabolized to sobriety and no longer altered. Patient with no head trauma to suggest intracranial hemorrhage, no overt signs of opioid intoxication or coingestion. No infectious symptoms and afebrile so doubt sepsis. Exam prior to discharge shows no evidence of Wernicke's encephalopathy. Patient with no signs of any medical emergencies at this time. Patient observed until clinically sober. No signs or symptoms of alcohol withdrawal while in the emergency department. Safe ride home was arranged with [ride provider]. Patient offered transfer to rehab facility but declined.",
+ "field_hints": {
+  "0": [
+   "ride home with",
+   "picked up by",
+   "safe ride"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Alcohol_intoxication_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

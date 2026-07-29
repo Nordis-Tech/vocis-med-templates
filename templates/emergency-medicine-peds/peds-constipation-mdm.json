@@ -1,0 +1,31 @@
+{
+ "schema_version": 1,
+ "id": "peds-constipation-mdm",
+ "name": "Constipation (Peds) MDM",
+ "trigger": "insert peds constipation mdm",
+ "section": "assessment",
+ "body": "[age] y/o patient presenting with hard stools for [number of days] days. Stools are nonbloody and appears to be related to diet ([dietary factors]). I have very low suspicion for SBO, volvulus, cystic fibrosis, or Hirschsprung disease. Family was given tips to improve diet such as increasing water intake, increasing fiber and the 4 \"P\" diet (pears, plums, peaches, and prunes). Patient also given Rx for Miralax and the family was informed on how to use it. Family were given return precautions and told to f/u with PMD.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "days of",
+   "day history"
+  ],
+  "2": [
+   "diet",
+   "low fiber",
+   "milk",
+   "picky eater"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Constipation",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

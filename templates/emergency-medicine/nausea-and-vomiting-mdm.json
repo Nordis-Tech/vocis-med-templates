@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "nausea-and-vomiting-mdm",
+ "name": "Nausea And Vomiting MDM",
+ "trigger": "insert nausea vomiting mdm",
+ "section": "assessment",
+ "body": "This patient with nausea and vomiting which is likely secondary to [benign infectious cause/cannabis hyperemesis syndrome/gastroparesis]. Considered but low risk for SBO (normal BM, passing flatus, no abdominal surgeries), no signs of DKA in labs. Patient BMP with normal electrolytes and no sign of dehydration causing prerenal AKI. Low suspicion for gastric or esophageal dysmotility as cause. Patient with no chest pain, unremarkable EKG so low suspicion for ACS. Based on history, exam, and work up low suspicion for pancreatitis, appendicitis, biliary pathology, or other emergent problem. Patient given zofran and tolerated PO here. Patient to be discharged with zofran and to follow up with PMD.",
+ "field_hints": {
+  "0": [
+   "gastroenteritis",
+   "viral illness",
+   "food poisoning"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Nausea/Vomiting_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

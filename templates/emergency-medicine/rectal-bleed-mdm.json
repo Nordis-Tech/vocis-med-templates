@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "rectal-bleed-mdm",
+ "name": "Rectal Bleed MDM",
+ "trigger": "insert rectal bleed mdm",
+ "section": "assessment",
+ "body": "This patient has a presentation consistent with rectal bleeding, most likely due to [suspected cause]. Low suspicion for inflammatory bowel disorder, rectal ulcer (HIV, syphilis, STI) or rectal foreign body. Presentation not consistent with other acute, emergent causes of upper or lower GI bleeding. No evidence of hemorrhagic shock.",
+ "field_hints": {
+  "0": [
+   "due to",
+   "hemorrhoid",
+   "fissure"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Rectal_bleed",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

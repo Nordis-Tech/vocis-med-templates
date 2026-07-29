@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "id": "peds-chest-pain-and-palpitations-mdm",
+ "name": "Chest Pain And Palpitations (Peds) MDM",
+ "trigger": "insert peds chest pain mdm",
+ "section": "assessment",
+ "body": "[age] y/o child presenting with chest pain/palpitations. Differential includes WPW, brugada, HOCM, ARVD, SVT, aortic dissection, endocarditis, myocarditis, pericarditis, GERD & musculoskeletal pain among others. Vitals are normal and the patient is clinically well appearing. No high risk features of chest pain such as: chest pain with exertion, chest pain with associated syncope, marfanoid body habitus, recent strep pharyngitis infection or family history of sudden cardiac death in relatives at a young age. Exam without murmurs, pericardial rub or CHF. EKG is normal sinus rhythm, normal PR, QRS, QTc intervals, normal axis, normal ST-T wave intervals. There is no evidence of complete/incomplete bundle branch blocks, ST elevation, delta wave, epsilon wave, dagger-like Q-waves or SVT. CXR negative for pneumonia, pneumothorax, pleural effusion or widened mediastinum. Cardiology was consulted, recommend [cardiology recommendation]. Patient will be discharged home with PMD and/or cardiology follow up.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "cardiology recommends",
+   "cards recommend",
+   "recommended"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Chest_Pain/Palpitations",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

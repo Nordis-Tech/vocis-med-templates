@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "sickle-cell-pain-crisis-mdm",
+ "name": "Sickle Cell - Pain Crisis MDM",
+ "trigger": "insert sickle cell - pain crisis mdm",
+ "section": "assessment",
+ "body": "This patient with known sickle cell disease presents with their classic pain syndrome for a vaso-occlusive crisis. Considered acute chest, stroke, splenic sequestration, and other emergent complications of sickle cell disease. Considered alternate etiologies of this patient's pain to include fracture, MSK pain, infection/abscess, and other ischemic etiologies (stroke, MI) but doubt these are likely. [Patient treated with opioids which controlled their pain and they were discharged./Despite multiple rounds of opioids patient's pain was not controlled, so patient was admitted for pain control.]",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Sickle_Cell_-_pain_crisis_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

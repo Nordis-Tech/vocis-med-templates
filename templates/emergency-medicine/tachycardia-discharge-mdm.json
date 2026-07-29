@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "tachycardia-discharge-mdm",
+ "name": "Tachycardia (Discharge) MDM",
+ "trigger": "insert tachycardia mdm",
+ "section": "assessment",
+ "body": "This patient presented with tachycardia with no apparent emergent cause. Patient is afebrile with no infectious symptoms, no signs of hyperthyroidism in the history and TSH pending, considered PE but less likely (no chest pain, sob, DVT risk factors, leg swelling, and satting well), doubt ACS (no chest pain, non STEMI ekg, and neg trop), no anemia on CBC, patient denies any drug/alcohol intoxication or withdrawal, patient euvolemic on exam and does not appear dry so doubt orthostatic changes.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Tachycardia-discharge_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

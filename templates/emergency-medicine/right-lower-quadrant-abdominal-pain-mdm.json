@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "id": "right-lower-quadrant-abdominal-pain-mdm",
+ "name": "Right Lower Quadrant Abdominal Pain MDM",
+ "trigger": "insert right lower quadrant pain mdm",
+ "section": "assessment",
+ "body": "This is a [age and sex] with RLQ pain, most concerning for [suspected diagnosis]. Abdominal exam without peritoneal signs. No evidence of acute abdomen at this time, [low suspicion for appendicitis given negative CT scan/patient with appendicitis as seen on CT scan, patient given ceftriaxone and flagyl, surgery consulted and patient admitted]. Given work up, low suspicion for acute hepatobiliary disease (including acute cholecystitis or cholangitis), acute infectious processes (pneumonia, hepatitis, pyelonephritis), vascular catastrophe, bowel obstruction, or viscus perforation. Presentation not consistent with other acute, emergent causes of abdominal pain at this time.\n[No signs of testicular torsion/No signs of ovarian torsion, tubo ovarian abscess, PID, neg Upreg so doubt ectopic pregnancy].",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "concerning for",
+   "suspicious for",
+   "likely"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#RLQ_abdominal_pain_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

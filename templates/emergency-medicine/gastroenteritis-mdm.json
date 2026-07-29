@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "gastroenteritis-mdm",
+ "name": "Gastroenteritis MDM",
+ "trigger": "insert gastroenteritis mdm",
+ "section": "assessment",
+ "body": "This patient presents with nausea, vomiting & diarrhea. Differential diagnosis includes possible acute gastroenteritis. Abdominal exam without peritoneal signs. Currently euvolemic without evidence of dehydration. Doubt invasive bacteria causing diarrhea such as C diff (no recent antibiotics), shiga toxin (non bloody). No recent travel. Patient is not immunocompromised. Diarrhea is non bloody so less likely inflammatory bowel disease. No evidence of surgical abdomen or other acute medical emergency including bowel obstruction, viscus perforation, vascular catastrophe, atypical appendicitis, acute cholecystitis, UGIB, thyrotoxicosis, or diverticulitis at this time. Presentation not consistent with other acute, emergent causes of vomiting / diarrhea at this time. No indication for abdominal imaging.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Gastroenteritis_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

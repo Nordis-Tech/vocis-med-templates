@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "peds-asthma-exacerbation-severe-mdm",
+ "name": "Asthma Exacerbation, Severe (Peds) MDM",
+ "trigger": "insert peds severe asthma mdm",
+ "section": "assessment",
+ "body": "[age] y/o patient with history of asthma presenting with severe asthma exacerbation. Vitals notable for tachypnea, hypoxia and tachycardia. Patient was given albuterol, atrovent, steroids and epinephrine. On re-assessment the patient still has significant increased work of breathing and tight breath sounds. CXR negative for pneumonia or pneumothorax. Although patient does not require intubation at this time, they will be admitted for continuous albuterol treatment and close monitoring. Parents agree with this plan and all questions were answered.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Asthma_Exacerbation_-_Severe",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

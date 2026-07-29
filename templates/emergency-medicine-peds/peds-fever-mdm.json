@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "id": "peds-fever-mdm",
+ "name": "Fever (Peds) MDM",
+ "trigger": "insert peds fever mdm",
+ "section": "assessment",
+ "body": "[age] y/o patient [UTD/not UTD] on childhood vaccines, otherwise healthy, full term presenting with fever. Currently well appearing and nontoxic. Given history and exam, low suspicion for serious bacterial infection including meningitis, pneumonia, or bacteremia. No meningismus, otherwise at baseline activity level with low suspicion for CNS infection. Query likely viral etiology. Discussed low risk but possible UTI and offered urine sampling; [UA performed/UA deferred after shared decision making with parents]. No evidence of strep pharyngitis at this time. No evidence of torsion. Given history and exam, no overt evidence of emergent intrabdominal process, corneal abrasion or tourniquets causing fussiness. Fever resolved with antipyretic. Patient now consolable and well appearing in ED. Patient is tolerating PO and appears well hydrated. Discussed alternating tylenol and ibuprofen as directed over the counter for antipyresis.\nDiscussed strict return precautions for worsening of symptoms, increased respiratory effort, signs of CNS infection including but not limited to changes in mental status or vomiting, or fever for more than 5 days. Discussed prompt follow up with primary pediatrician in 24-48 hours for recheck or return to ED sooner if concern or if cannot schedule appointment.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "up to date",
+   "vaccinated",
+   "unvaccinated",
+   "immunizations"
+  ],
+  "2": [
+   "urinalysis",
+   "checked urine",
+   "declined urine"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Fever",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

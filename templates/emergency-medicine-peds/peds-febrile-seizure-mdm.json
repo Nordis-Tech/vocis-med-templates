@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "peds-febrile-seizure-mdm",
+ "name": "Febrile Seizure (Peds) MDM",
+ "trigger": "insert peds febrile seizure mdm",
+ "section": "assessment",
+ "body": "[age] y/o patient presenting with febrile seizure. Patient had one episode of simple seizure that lasted less than 5 min and did not recur or require antiepileptic treatment. No apparent underlying cause of seizure and no postictal state. Patient has no evidence of meningitis (HA, photophobia, neck stiffness or AMS), no focal neuro exam to indicate mass, no hx of epilepsy and no altered status to indicate hypoglycemia or electrolyte abnormality. Given that the patient is not immunocompromised and at an appropriate age w/o evidence of meningeal signs, LP was deemed inappropriate for this patient. Patient was treated with antipyretics and was well appearing in ED. Family reassured and told to f/u with PMD and return if another seizure occurs within 24 hours or pt appears ill or has any other concerning symptoms. Family agreed with plan and all questions were answered.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Febrile_Seizure",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

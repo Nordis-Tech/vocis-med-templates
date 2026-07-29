@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "nstemi-mdm",
+ "name": "NSTEMI MDM",
+ "trigger": "insert nstemi mdm",
+ "section": "assessment",
+ "body": "Patient presented with chest pain concerning for ACS, EKG was non STEMI, however troponin was elevated concerning for NSTEMI, and the patient was given aspirin and started on heparin, pain was controlled with [analgesic given], cardiology was consulted and patient was admitted. Patient with no signs of heart failure. Given history and story considered but low risk for aortic dissection, pneumonia, or PE.",
+ "field_hints": {
+  "0": [
+   "pain controlled with",
+   "morphine",
+   "nitroglycerin"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#NSTEMI_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

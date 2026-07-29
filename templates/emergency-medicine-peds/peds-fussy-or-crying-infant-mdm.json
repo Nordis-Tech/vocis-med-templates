@@ -1,0 +1,23 @@
+{
+ "schema_version": 1,
+ "id": "peds-fussy-or-crying-infant-mdm",
+ "name": "Fussy Or Crying Infant (Peds) MDM",
+ "trigger": "insert fussy infant mdm",
+ "section": "assessment",
+ "body": "[age in months]-month-old patient presents with fussiness and crying. Afebrile. No corneal abrasion on fluorescein staining. Based on physical exam considered and determined extremely unlikely hair tourniquet (no swelling/tourniquet found), AOM (no bulging/pus), strep throat (no exudates or swelling), PNA (CTABL, no distress). GU exam without evidence of torsion, foreign body, abuse, trauma, phimosis, paraphimosis. Fontanelle flat, neck supple, good tone, moving all extremities. No lymphadenopathy or tonsillar exudates/swelling to suggest strep throat. Non-accidental trauma unlikely based on history and exam (including no retinal hemorrhage on fundoscopy, although exam technically limited given patient's age). Abdominal pathology unlikely given soft and non-tender abdomen, no history of blood in stool or bilious emesis. No evidence of fracture, dislocation, cellulitis, or septic joints on physical exam of all extremities. Child consolable with swaddling and pacifier, tolerating po, and well-appearing; so patient is suitable for discharge with strict return precautions and outpatient follow up.",
+ "field_hints": {
+  "0": [
+   "month old",
+   "months old",
+   "week old",
+   "weeks old"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Fussy_Infant_/_Crying_Infant",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

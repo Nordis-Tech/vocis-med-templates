@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "sickle-cell-acute-chest-syndrome-mdm",
+ "name": "Sickle Cell - Acute Chest Syndrome MDM",
+ "trigger": "insert sickle cell - acute chest syndrome mdm",
+ "section": "assessment",
+ "body": "This patient with known SCD presents with chest/back pain with constellation of symptoms and findings concerning for acute chest syndrome; this presentation is different than the patient's typical pain crisis. Considered alternate etiologies of chest pain including acute coronary syndromes, PE, pneumothorax or pneumonia but think this is less likely. Patient given antibiotics, hematology was consulted and patient was admitted.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Sickle_cell_-_acute_chest_syndrome",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

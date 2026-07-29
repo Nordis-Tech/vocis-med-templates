@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "id": "peds-conjunctivitis-mdm",
+ "name": "Conjunctivitis (Peds) MDM",
+ "trigger": "insert peds conjunctivitis mdm",
+ "section": "assessment",
+ "body": "[age] y/o patient with conjunctivitis likely bacterial vs viral. Based on history and physical exam doubt herpes simplex keratitis, gonorrheal conjunctivitis, chlamydial conjunctivitis, orbital cellulitis, acute angle closure glaucoma or uveitis. No ocular trauma. Patient given [antibiotic prescribed] for antibiotics and told to follow up with primary doctor. All questions answered. Patient and family agree with assessment and plan. Strict ED return precautions were provided.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "eye drops",
+   "ointment",
+   "prescribed"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Conjunctivitis",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

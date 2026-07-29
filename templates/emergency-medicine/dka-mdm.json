@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "dka-mdm",
+ "name": "DKA MDM",
+ "trigger": "insert dka mdm",
+ "section": "assessment",
+ "body": "This patient presents with hyperglycemia and symptoms concerning for DKA. Differential diagnosis includes other metabolic causes of hyperglycemia such as HHS, worsened diabetes or medication noncompliance. Considered possible causes of DKA to include infection (intrabdominal infection, UTI, pneumonia), infarction / ischemia (acute coronary syndrome, cerebral vascular accident, pulmonary embolism), medication non-compliance with insulin therapy, illicit substance abuse, iatrogenic (including prescription medications and drug-drug interactions), idiopathic causes. Most likely etiology at this time is [likely etiology]. Patient given fluids and started on insulin drip, admitted to MICU.",
+ "field_hints": {
+  "0": [
+   "due to",
+   "secondary to",
+   "triggered by"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#DKA_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

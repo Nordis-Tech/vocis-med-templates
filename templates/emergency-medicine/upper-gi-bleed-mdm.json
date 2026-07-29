@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "upper-gi-bleed-mdm",
+ "name": "Upper GI Bleed MDM",
+ "trigger": "insert upper gi bleed mdm",
+ "section": "assessment",
+ "body": "This patient presents with symptoms concerning for an acute upper GI bleed. Differential diagnoses includes peptic ulcer disease, versus gastritis/gastric ulcer, versus possible AVM. Presentation not consistent with esophageal or gastric variceal bleeding or Boerhaave's syndrome. Presentation not consistent with other etiologies upper GI bleeding at this time. No red flag features or high risk bleeding. No evidence of hemorrhagic shock. Glasgow-Blatchford Bleeding (GBS) score: [GBS score]. Based on this well validated study, the patient [can safely be discharged for outpatient therapy/is \"high risk\" for needing a medical intervention to include transfusion, endoscopy or surgery, so the patient was admitted]. Patient received PPI, octreotide, ceftriaxone.",
+ "field_hints": {
+  "0": [
+   "glasgow blatchford",
+   "blatchford score"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#UGIB",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "id": "cardiac-arrest-mdm",
+ "name": "Cardiac Arrest MDM",
+ "trigger": "insert cardiac arrest mdm",
+ "section": "assessment",
+ "body": "Per EMS report, patient [was found down/had witnessed arrest]. Approximate downtime prior to compressions: [downtime]. Initial Rhythm: [initial rhythm], ROSC was achieved and patient was transported to hospital but en route patient rearrested. Cardiac compressions were performed immediately by staff in order to sustain blood flow. The patient was ventilated and oxygenated via BVM and then through endotracheal tube after intubation. The patient received appropriate ACLS measures and these were repeated as necessary throughout the resuscitation. See nursing note for medications and times given. Cardiac arrest was likely secondary to [suspected cause]. Critical care time spent > 30 minutes in coordination of efforts for cardiopulmonary resuscitation. [ROSC was achieved and patient admitted to ICU./Despite all efforts, patient remained in cardiac arrest with no response to treatment measures and resuscitation attempt. I discontinued resuscitation and patient was pronounced deceased. Family was made aware./Family members were notified that the patient may pass away soon. Family members requested discontinuation of resuscitation efforts. After discontinuation of resuscitation, I did not observe spontaneous breathing or appreciate heart sounds on auscultation. There was no palpable radial pulse. The patient did not respond to nail bed stimuli. I examined the patient and there was no pupillary response to light. Patient was pronounced deceased.]",
+ "field_hints": {
+  "1": [
+   "down for",
+   "down time"
+  ],
+  "2": [
+   "rhythm was",
+   "asystole",
+   "v fib",
+   "pea"
+  ],
+  "3": [
+   "secondary to",
+   "likely due to",
+   "suspect"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Cardiac_arrest_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

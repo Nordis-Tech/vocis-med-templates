@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "peds-asthma-exacerbation-mild-mdm",
+ "name": "Asthma Exacerbation, Mild (Peds) MDM",
+ "trigger": "insert peds mild asthma mdm",
+ "section": "assessment",
+ "body": "[age] y/o patient with history of asthma presenting with mild asthma exacerbation. Patient given albuterol, atrovent and steroids. Unlikely pneumothorax or pneumonia given history of asthma, physical exam findings and significant improvement with treatment. On re-assessment patient has normal vital signs without signs of respiratory distress or increased work of breathing. Patient and parents were given strict ED return precautions and agree with assessment and plan. Albuterol rx refilled. Will follow-up with PMD in next few days.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Asthma_Exacerbation_-_Mild",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

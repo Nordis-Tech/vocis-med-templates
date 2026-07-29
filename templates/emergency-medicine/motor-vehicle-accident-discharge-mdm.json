@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "motor-vehicle-accident-discharge-mdm",
+ "name": "Motor Vehicle Accident (Discharge) MDM",
+ "trigger": "insert motor vehicle accident mdm",
+ "section": "assessment",
+ "body": "This [age] patient presents subacutely after a motor vehicle accident with [pain location] pain. Normal appearing without any signs or symptoms of serious injury on secondary trauma survey. Low suspicion for ICH or other intracranial traumatic injury. No seatbelt signs or abdominal ecchymosis to indicate concern for serious trauma to the thorax or abdomen. Pelvis without evidence of injury and patient is neurologically intact. Explained to patient that they will likely be sore for the coming days and can use tylenol/ibuprofen to control the pain, patient given return precautions.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#MVA_Discharge_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

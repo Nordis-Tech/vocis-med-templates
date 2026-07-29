@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "cough-mdm",
+ "name": "Cough MDM",
+ "trigger": "insert cough mdm",
+ "section": "assessment",
+ "body": "This patient presents with acute cough, most consistent with [suspected etiology]. Presentation not consistent with acute bacterial pneumonia, influenza, asthma, transient airway hyperresponsiveness. Presentation not consistent with chronic causes of cough (including GERD, asthma, postnasal discharge, medication side effect, CHF, lung cancer or mass).",
+ "field_hints": {
+  "0": [
+   "consistent with",
+   "likely due to",
+   "secondary to"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Cough_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

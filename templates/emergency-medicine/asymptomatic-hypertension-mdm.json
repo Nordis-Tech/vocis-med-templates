@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "asymptomatic-hypertension-mdm",
+ "name": "Asymptomatic Hypertension MDM",
+ "trigger": "insert asymptomatic hypertension mdm",
+ "section": "assessment",
+ "body": "Patient presents to the emergency department complaining of high blood pressure. Patient is otherwise asymptomatic without confusion, chest pain, dysuria, vision changes, focal neurological deficit or SOB. Patient is hypertensive here. Patient has not been taking their HTN medication. Doubt hypertensive emergency, patient with no signs of AMS, pulmonary edema, heart failure, ACS, PRES syndrome, intracranial hemorrhage, renal infarction or failure or other end organ damage. Plan to discharge patient home with PMD follow up.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Asymptomatic_HTN",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

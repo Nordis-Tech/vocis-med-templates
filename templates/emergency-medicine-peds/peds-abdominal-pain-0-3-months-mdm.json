@@ -1,0 +1,23 @@
+{
+ "schema_version": 1,
+ "id": "peds-abdominal-pain-0-3-months-mdm",
+ "name": "Abdominal Pain, 0-3 Months (Peds) MDM",
+ "trigger": "insert peds infant abdominal pain mdm",
+ "section": "assessment",
+ "body": "[age] y/o child presents with abdominal distension +/- vomiting and fevers. Patient has a normal birthing history, no hx of NICU stay or other complications. Based on labs, abdominal KUB, ultrasound I have low suspicion for necrotizing enterocolitis, pyloric stenosis, volvulus, torsion, toxic megacolon, incarcerated inguinal hernia, constipation or acute gastroenteritis. Patient was given antipyretic and oral rehydration solution. Tolerated PO in department. Presentation not consistent with other acute, emergent causes of abdominal pain at this time. [Will be discharged home with parents to f\\/u with their PMD/Will be discharged home with parents and return tomorrow for belly recheck].",
+ "field_hints": {
+  "0": [
+   "week old",
+   "weeks old",
+   "month old",
+   "months old"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Abdominal_Pain_%280_-_3_months%29",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

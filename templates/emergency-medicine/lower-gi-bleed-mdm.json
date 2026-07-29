@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "lower-gi-bleed-mdm",
+ "name": "Lower GI Bleed MDM",
+ "trigger": "insert lower gi bleed mdm",
+ "section": "assessment",
+ "body": "This patient presents with symptoms concerning for a lower GI bleed. Differential diagnoses include diverticulosis (most common cause) versus hemorrhoids. Less likely etiologies include angiodysplasia, cancer, IBD. Presentation not consistent with mesenteric ischemia or ischemic colitis, brisk or life threatening upper GIB as patient has no evidence of hemorrhagic shock, melena.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Lower_GI_bleed",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

@@ -1,0 +1,25 @@
+{
+ "schema_version": 1,
+ "id": "peds-head-injury-low-risk-mdm",
+ "name": "Head Injury, Low Risk (Peds) MDM",
+ "trigger": "insert peds head injury low risk mdm",
+ "section": "assessment",
+ "body": "[age] y/o patient presenting with head trauma. Given mechanism, history, and physical exam findings, I have a low suspicion for intracranial hemorrhage, basilar skull fracture, increased intracranial pressure/impending herniation, DAI, non-accidental trauma or c-spine injury. Patient's GCS is 15, mechanism is low energy and there is no history of LOC. Based on PECARN rules, the patient has a low risk of serious intracranial injury and therefore CT head is NOT recommended. Patient is well appearing and tolerating PO with no other injuries. [Patient is safe for DC home at this time/Patient was observed for 4-6 hours in the department then discharged home]. Patient and family were advised to f/u with PMD and instructed on appropriate return precautions.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "safe for discharge",
+   "observed for"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Head_Injury_-_Low_Risk",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}
