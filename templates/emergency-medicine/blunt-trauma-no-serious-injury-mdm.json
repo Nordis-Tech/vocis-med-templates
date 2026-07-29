@@ -4,7 +4,7 @@
  "name": "Blunt Trauma (No Serious Injury) MDM",
  "trigger": "insert blunt trauma mdm",
  "section": "assessment",
- "body": "Given work up, exam, and history low suspicion for intracranial hemorrhage or trauma, carotid or vertebral artery dissection, intrathoracic trauma (pulmonary contusion, blunt cardiac trauma, pneumothorax, hemothorax, cardiac tamponade, rib fractures), intra abdominal trauma (no liver, spleen, or renal lacerations, doubt hollow viscus injury given soft abdomen on repeat exams, no free air seen, consistently normotensive), extremity fracture, extremity dislocation, compartment syndrome.",
+ "body": "Given work up, exam, and history low suspicion for intracranial hemorrhage or trauma, carotid or vertebral artery dissection, intrathoracic trauma (pulmonary contusion, blunt cardiac trauma, pneumothorax, hemothorax, cardiac tamponade, rib fractures), intra abdominal trauma (no liver, spleen, or renal lacerations, doubt hollow viscus injury given soft abdomen on repeat exams, no free air seen, consistently normotensive), extremity fracture, extremity dislocation, or compartment syndrome.",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Blunt_Trauma-no_serious_injury_MDM",

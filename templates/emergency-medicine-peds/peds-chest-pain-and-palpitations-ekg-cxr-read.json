@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "peds-chest-pain-and-palpitations-ekg-cxr-read",
+ "name": "Chest Pain And Palpitations EKG And CXR Read (Peds)",
+ "trigger": "insert peds chest pain ekg and x-ray read",
+ "section": "objective",
+ "body": "EKG is normal sinus rhythm, normal PR, QRS, QTc intervals, normal axis, normal ST-T wave intervals. There is no evidence of complete/incomplete bundle branch blocks, ST elevation, delta wave, epsilon wave, dagger-like Q-waves or SVT. [CXR negative for pneumonia, pneumothorax, pleural effusion or widened mediastinum./CXR not obtained.]",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Chest_Pain/Palpitations",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

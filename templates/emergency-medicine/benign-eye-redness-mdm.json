@@ -4,14 +4,14 @@
  "name": "Benign Eye Redness MDM",
  "trigger": "insert eye redness mdm",
  "section": "assessment",
- "body": "Patient presents with Scleral injection. No recent eye trauma or suspected microtrauma (dust, sand, etc). Negative Seidel sign, no sign of corneal abrasion/ulcer. No history of discharge so less likely bacterial or viral conjunctivitis. No significant photophobia. IOP is [IOP value] so doubt acute angle closure glaucoma. Given history and exam I have low suspicion for globe rupture, uveitis, HSV keratitis, Endophthalmitis, Foreign Body. Patient likely has allergic conjunctivitis and was prescribed [medication prescribed].",
+ "body": "Patient presents with scleral injection. [No recent eye trauma or suspected microtrauma (dust, sand, etc.)./Patient reports recent eye trauma or possible microtrauma.] [Negative Seidel sign, no sign of corneal abrasion or ulcer./Positive Seidel sign or corneal defect noted.] No history of discharge so less likely bacterial or viral conjunctivitis. [No significant photophobia./Photophobia present.] IOP is [IOP value] so doubt acute angle closure glaucoma. Given history and exam I have low suspicion for globe rupture, uveitis, HSV keratitis, endophthalmitis, foreign body. Patient likely has allergic conjunctivitis and was prescribed [medication prescribed].",
  "field_hints": {
-  "0": [
+  "3": [
    "iop",
    "intraocular pressure",
    "pressure was"
   ],
-  "1": [
+  "4": [
    "prescribed",
    "discharged with",
    "eye drops"

@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "allergic-rash-treatment-plan",
+ "name": "Allergic Rash Treatment and Discharge Plan",
+ "trigger": "insert allergic rash treatment plan",
+ "section": "plan",
+ "body": "[Patient improved with H1 and H2 blockers and steroids./Patient did not improve with initial treatment.] [No need for epinephrine./Epinephrine administered.] [Prescribed patient EpiPen Rx./No EpiPen indicated.] Patient to keep a food diary and follow up with PMD for allergy testing.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Allergic_rash_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

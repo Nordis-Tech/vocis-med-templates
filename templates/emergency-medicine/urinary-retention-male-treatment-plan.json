@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "urinary-retention-male-treatment-plan",
+ "name": "Urinary Retention (Male) Treatment and Disposition",
+ "trigger": "insert urinary retention treatment plan",
+ "section": "plan",
+ "body": "[Foley catheter placed with relief of the patient's pain./Patient able to void spontaneously without foley placement.] [Urology was consulted and patient will follow up with them for trial of void./Patient will follow up with urology as an outpatient.] [Patient prescribed flomax./Patient continued on home flomax.]",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Urinary_Retention_Male_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

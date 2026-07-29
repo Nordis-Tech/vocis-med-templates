@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "peds-head-injury-high-risk-ct-disposition",
+ "name": "Head Injury High Risk CT Result and Disposition (Peds)",
+ "trigger": "insert peds head injury ct result and disposition",
+ "section": "plan",
+ "body": "CT imaging shows [CT findings]. [Neurosurgery emergently consulted./Neurosurgery consultation not indicated.] [Patient admitted for overnight observation given persistent neurologic deficits./Patient observed in ER for 4-6 hours, C-collar removed, and discharged home with close PMD follow up.]",
+ "field_hints": {
+  "0": [
+   "ct showed",
+   "ct shows",
+   "ct was"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Head_Injury_-_High_Risk",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

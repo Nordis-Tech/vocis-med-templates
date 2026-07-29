@@ -4,7 +4,20 @@
  "name": "Hyperkalemia (Symptomatic) MDM",
  "trigger": "insert symptomatic hyperkalemia mdm",
  "section": "assessment",
- "body": "Patient found to have symptomatic hyperkalemia with ecg changes likely secondary to ESRD. Patient not taking ACE-I, ARBs, SGLT2 inhibitor, digoxin, no recent burns or trauma to explain hyperkalemia, doubt drug induced, unlikely secondary to crush or thermal injury. Given CBC and BMP results doubt DKA or tumor lysis syndrome. Patient given temporizing measures of calcium gluconate, bicarb, insulin, as well as lasix and lokelma to reduce potassium level. Patient has ESRD and spoke with nephrology with plan for emergent dialysis.",
+ "body": "Patient found to have symptomatic hyperkalemia with ecg changes likely secondary to [suspected cause]. Patient not taking ACE-I, ARBs, SGLT2 inhibitor, or digoxin and no recent burns or trauma to explain hyperkalemia, so doubt drug induced and unlikely secondary to crush or thermal injury. Given CBC and BMP results doubt DKA or tumor lysis syndrome. [potassium lowering treatment given] [Nephrology consulted with plan for emergent dialysis./Nephrology consulted for further management.]",
+ "field_hints": {
+  "0": [
+   "secondary to",
+   "due to",
+   "esrd"
+  ],
+  "1": [
+   "calcium gluconate",
+   "insulin",
+   "lasix",
+   "lokelma"
+  ]
+ },
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Hyperkalemia_MDM",

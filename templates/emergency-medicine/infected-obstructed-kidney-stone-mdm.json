@@ -4,7 +4,7 @@
  "name": "Infected Obstructed Kidney Stone MDM",
  "trigger": "insert infected kidney stone mdm",
  "section": "assessment",
- "body": "Patient presents with flank pain and is found to have a kidney stone that is obstructed with signs of infection concerning for infected obstructed kidney stone so Urology was consulted and patient to be taken to OR with urology for stent placement to relieve obstruction. Patient given fluids and ceftriaxone. Considered and doubt other acute emergent abdominal pathology (appendicitis, biliary pathology, diverticulitis, AAA, genital torsion).",
+ "body": "Patient presents with flank pain and is found to have a kidney stone that is obstructed with signs of infection concerning for infected obstructed kidney stone. Considered and doubt other acute emergent abdominal pathology (appendicitis, biliary pathology, diverticulitis, AAA, genital torsion). [Patient given fluids and ceftriaxone./Patient given fluids and antibiotics.] [Urology consulted with plan for OR for stent placement to relieve obstruction./Urology consulted for further management.]",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Infected_Obstructed_kidney_stone",

@@ -4,7 +4,7 @@
  "name": "Diabetic Foot Infection (Admit) MDM",
  "trigger": "insert diabetic foot infection mdm",
  "section": "assessment",
- "body": "Presentation most consistent with diabetic foot infection. Given History, Exam, and Workup cannot rule out underlying osteomyelitis, however have low suspicion for Necrotizing Fasciitis, Abscess, DVT. Patient with no signs of sepsis. Patient given empiric vanc, cipro, flagyl.",
+ "body": "Presentation most consistent with diabetic foot infection. Given history, exam, and workup cannot rule out underlying osteomyelitis, however have low suspicion for necrotizing fasciitis, abscess, or DVT. [Patient with no signs of sepsis./Patient with signs concerning for sepsis.] [Patient given empiric vanc, cipro, and flagyl./Patient given alternative empiric antibiotics.]",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Diabetic_Foot_infection_-_admit_MDM",

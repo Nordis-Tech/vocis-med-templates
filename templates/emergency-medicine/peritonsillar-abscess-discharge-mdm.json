@@ -4,7 +4,7 @@
  "name": "Peritonsillar Abscess (Discharge) MDM",
  "trigger": "insert peritonsillar abscess mdm",
  "section": "assessment",
- "body": "Patient found to have peritonsillar abscess with no signs of airway compromise or obstruction. Patient is able to tolerate secretions. Peritonsillar abscess was drained with 18 gauge needle after anesthesia by bupivacaine with no complications, patient feeling better. Given that the patient is not immunocompromised, able to tolerate PO, nontoxic appearing, and no signs of trismus or airway compromise, plan to discharge the patient home with augmentin. Considered and doubt RPA, Ludwig's angina, epiglottitis, EBV, or acute HIV.",
+ "body": "Patient found to have peritonsillar abscess with no signs of airway compromise or obstruction. [Patient is able to tolerate secretions./Patient is having difficulty tolerating secretions.] Considered and doubt RPA, Ludwig's angina, epiglottitis, EBV, or acute HIV.",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#PTA_discharged_MDM",

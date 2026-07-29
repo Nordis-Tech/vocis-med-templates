@@ -4,14 +4,14 @@
  "name": "Dizziness (High-risk Central Vertigo) MDM",
  "trigger": "insert central vertigo mdm",
  "section": "assessment",
- "body": "Patient with persistent vertigo that is not fatigable with no obvious trigger which is concerning for central etiology of either posterior circulation stroke vs intracranial mass vs intracranial hemorrhage vs vertebral basilar artery insufficiency. CT head and CTA head and neck ordered and shows [CT findings]. Neurology consulted and MRI ordered which shows [MRI findings].",
+ "body": "Patient with persistent vertigo that is not fatigable with no obvious trigger which is concerning for central etiology of either posterior circulation stroke vs intracranial mass vs intracranial hemorrhage vs vertebral basilar artery insufficiency. [CT and CTA findings] [Neurology consulted./Neurology consult pending.] [MRI findings]",
  "field_hints": {
   "0": [
    "ct showed",
    "ct shows",
    "cta"
   ],
-  "1": [
+  "2": [
    "mri showed",
    "mri shows"
   ]

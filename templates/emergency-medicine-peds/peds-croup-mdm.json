@@ -4,23 +4,23 @@
  "name": "Croup (Peds) MDM",
  "trigger": "insert peds croup mdm",
  "section": "assessment",
- "body": "[age] y/o patient [UTD/not UTD] on childhood vaccines presenting with [number of days] days of barking cough and fever at home with [stridor/no stridor] on exam most likely secondary to croup. Patient has no muffled voice or significant fever. Patient is nonseptic in appearance with no copious drooling or secretions. Doubt anaphylaxis, epiglottitis, bacterial tracheitis, laryngotracheomalacia, foreign body airway obstruction, peritonsillar abscess, retropharyngeal abscess. Patient was given dexamethasone, racemic epinephrine and observed in ED for 3 hours. [Will DC home with rx for a second dose of dexamethasone in 72 hours/Will admit given patient's persistent respiratory symptoms, stridor at rest and requiring ≥2 treatments with epinephrine]. Family agrees with plan.",
+ "body": "[age] y/o patient presenting with [number of days] days of barking cough and fever, most likely secondary to croup. [Patient is UTD on childhood vaccines./Patient is not UTD on childhood vaccines.] [Stridor noted on exam./No stridor on exam.] [Patient has no muffled voice or significant fever and is nonseptic in appearance with no copious drooling or secretions./Muffled voice, significant fever, drooling, or septic appearance noted.] Doubt anaphylaxis, epiglottitis, bacterial tracheitis, laryngotracheomalacia, foreign body airway obstruction, peritonsillar abscess, retropharyngeal abscess. [Patient was given dexamethasone and observed in the ED./Patient was given dexamethasone and racemic epinephrine and observed in the ED.] [Will DC home with rx for a second dose of dexamethasone in 72 hours./Will admit given patient's persistent respiratory symptoms, stridor at rest and requiring ≥2 treatments with epinephrine.] [Family agrees with plan and all questions were answered./Family expressed concerns which were addressed as documented.]",
  "field_hints": {
   "0": [
    "year old",
    "years old"
   ],
   "1": [
+   "days of",
+   "day history"
+  ],
+  "2": [
    "up to date",
    "vaccinated",
    "unvaccinated",
    "immunizations"
   ],
-  "2": [
-   "days of",
-   "day history"
-  ],
-  "4": [
+  "6": [
    "discharge home",
    "admit"
   ]

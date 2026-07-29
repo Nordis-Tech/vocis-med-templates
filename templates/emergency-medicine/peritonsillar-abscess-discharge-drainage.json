@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "peritonsillar-abscess-discharge-drainage",
+ "name": "Peritonsillar Abscess Drainage Procedure",
+ "trigger": "insert peritonsillar abscess drainage procedure",
+ "section": "plan",
+ "body": "Peritonsillar abscess was drained with [needle gauge] gauge needle after local anesthesia with [anesthetic]. [No complications; patient feeling better./No immediate complications.]",
+ "field_hints": {
+  "1": [
+   "bupivacaine",
+   "marcaine"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#PTA_discharged_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

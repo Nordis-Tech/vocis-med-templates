@@ -4,7 +4,7 @@
  "name": "Abdominal Pain, 0-3 Months (Peds) MDM",
  "trigger": "insert peds infant abdominal pain mdm",
  "section": "assessment",
- "body": "[age] y/o child presents with abdominal distension +/- vomiting and fevers. Patient has a normal birthing history, no hx of NICU stay or other complications. Based on labs, abdominal KUB, ultrasound I have low suspicion for necrotizing enterocolitis, pyloric stenosis, volvulus, torsion, toxic megacolon, incarcerated inguinal hernia, constipation or acute gastroenteritis. Patient was given antipyretic and oral rehydration solution. Tolerated PO in department. Presentation not consistent with other acute, emergent causes of abdominal pain at this time. [Will be discharged home with parents to f\\/u with their PMD/Will be discharged home with parents and return tomorrow for belly recheck].",
+ "body": "[age] y/o child presents with abdominal distension +/- vomiting and fevers. [Patient has a normal birthing history with no hx of NICU stay or other complications./Birth history notable for NICU stay or other complications.] Based on labs, abdominal KUB, and ultrasound I have low suspicion for necrotizing enterocolitis, pyloric stenosis, volvulus, torsion, toxic megacolon, incarcerated inguinal hernia, constipation or acute gastroenteritis. [Patient was given antipyretic and oral rehydration solution and tolerated PO in the department./Patient did not tolerate PO in the department.] Presentation not consistent with other acute, emergent causes of abdominal pain at this time. [Will be discharged home with parents to f\\/u with their PMD./Will be discharged home with parents and return tomorrow for belly recheck.]",
  "field_hints": {
   "0": [
    "week old",

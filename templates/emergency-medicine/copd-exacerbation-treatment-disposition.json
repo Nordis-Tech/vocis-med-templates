@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "copd-exacerbation-treatment-disposition",
+ "name": "COPD Exacerbation Treatment and Disposition",
+ "trigger": "insert copd exacerbation treatment and disposition",
+ "section": "plan",
+ "body": "[Patient given ipratropium, albuterol, and solumedrol here with improvement of symptoms./Patient given ipratropium, albuterol, and solumedrol here without significant improvement.] [Patient will be sent home with a steroid burst and azithromycin./Patient will be admitted for further management.]",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#COPD_exacerbation",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

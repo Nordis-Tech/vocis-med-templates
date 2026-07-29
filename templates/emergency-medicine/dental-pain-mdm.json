@@ -4,13 +4,7 @@
  "name": "Dental Pain MDM",
  "trigger": "insert dental pain mdm",
  "section": "assessment",
- "body": "Patient presents for dental pain due to suspected dental caries. Patient not immunosuppressed, afebrile and well appearing with patent airway, have low suspicion for deep space infection or any concern for airway compromise. Based on history, physical, and work up. No evidence of tooth fracture, avulsion, or bleeding socket. No evidence of RPA, PTA, Ludwig's angina, periapical abscess. Offered patient dental nerve block for pain which patient [accepted/declined]. Instructed patient to continue to treat pain with ibuprofen/acetaminophen until they see a dentist. Defer ABX for dental pain alone with no overt evidence of infection. Patient discharged home and will follow up with dentist. Discussed return precautions for odontogenic infections and other dental pain emergencies. Will provide dental clinic list.",
- "field_hints": {
-  "0": [
-   "agreed",
-   "refused"
-  ]
- },
+ "body": "Patient presents for dental pain due to suspected dental caries. Patient not immunosuppressed, afebrile, and well appearing with patent airway; have low suspicion for deep space infection or any concern for airway compromise. Based on history, physical, and work up, no evidence of tooth fracture, avulsion, bleeding socket, RPA, PTA, Ludwig's angina, or periapical abscess.",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Dental_Pain_MDM",

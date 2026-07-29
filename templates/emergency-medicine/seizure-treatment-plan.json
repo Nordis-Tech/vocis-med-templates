@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "id": "seizure-treatment-plan",
+ "name": "Seizure Treatment and Disposition",
+ "trigger": "insert seizure treatment and disposition",
+ "section": "plan",
+ "body": "Patient was loaded with [seizure medication and dose] in the ED and discharged with a prescription for [rescue medication and dose]. [DMV was notified to remove patient's license; patient was given strict seizure precautions./Patient was given strict seizure precautions including not driving.] [Patient to follow up with PMD./Patient to follow up with neurology.]",
+ "field_hints": {
+  "0": [
+   "keppra",
+   "levetiracetam",
+   "loaded with"
+  ],
+  "1": [
+   "nayzilam",
+   "midazolam"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Seizure_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

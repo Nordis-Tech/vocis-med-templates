@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "chf-exacerbation-treatment-disposition",
+ "name": "CHF Exacerbation Treatment and Disposition",
+ "trigger": "insert chf exacerbation treatment and disposition",
+ "section": "plan",
+ "body": "[The patient was given lasix and nitro and admitted for acute management of ADHF./The patient was hemodynamically stable so was given lasix and discharged home with a mild heart failure exacerbation, told to increase lasix dosing for 2 days and then return to normal dosing with close follow up with PMD or cardiologist.]",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#CHF_exacerbation_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

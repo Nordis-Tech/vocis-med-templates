@@ -4,7 +4,7 @@
  "name": "COPD Exacerbation MDM",
  "trigger": "insert copd exacerbation mdm",
  "section": "assessment",
- "body": "This patient presents with symptoms most consistent with an acute COPD exacerbation. This constellation of symptoms is similar to prior exacerbations. The likely precipitant is [acute respiratory infection/weather change or air quality/recent beta-blocker or opiate use]. Low suspicion for alternate etiologies such as pneumothorax, acute PE, pneumonia. Presentation not consistent with other acute cardiopulmonary causes including ACS, CHF. Patient given ipratropium, albuterol, solumedrol here with improvement of symptoms. And will be sent home with steroid burst and azithromycin.",
+ "body": "This patient presents with symptoms most consistent with an acute COPD exacerbation. [This constellation of symptoms is similar to prior exacerbations./This presentation differs from prior exacerbations.] The likely precipitant is [acute respiratory infection/weather change or air quality/recent beta-blocker or opiate use]. Low suspicion for alternate etiologies such as pneumothorax, acute PE, pneumonia. Presentation not consistent with other acute cardiopulmonary causes including ACS, CHF.",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#COPD_exacerbation",

@@ -4,7 +4,7 @@
  "name": "Upper Respiratory Infection MDM",
  "trigger": "insert upper respiratory infection mdm",
  "section": "assessment",
- "body": "This patient presents with symptoms suspicious for likely viral upper respiratory infection. Based on history and physical doubt sinusitis. COVID test was sent off and pending. Do not suspect underlying cardiopulmonary process. I considered, but think unlikely, dangerous causes of this patient's symptoms to include ACS, CHF or COPD exacerbations, pneumonia, pneumothorax. Patient is nontoxic appearing and not in need of emergent medical intervention. Patient told to self isolate at home until symptoms subside for 72 hours, and that they will call with the COVID results.",
+ "body": "This patient presents with symptoms suspicious for likely viral upper respiratory infection. Based on history and physical doubt sinusitis. Do not suspect underlying cardiopulmonary process. I considered, but think unlikely, dangerous causes of this patient's symptoms to include ACS, CHF or COPD exacerbations, pneumonia, pneumothorax. [Patient is nontoxic appearing and not in need of emergent medical intervention./Patient is toxic appearing.]",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#URI_MDM",

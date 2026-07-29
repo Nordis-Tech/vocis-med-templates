@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "id": "peds-uti-ua-treatment",
+ "name": "UTI UA Result and Treatment (Peds)",
+ "trigger": "insert peds uti treatment",
+ "section": "plan",
+ "body": "UA notable for [UA findings]. [Urine culture was sent./Urine culture not sent.] Will treat with [antibiotic].",
+ "field_hints": {
+  "0": [
+   "leuk esterase",
+   "nitrites",
+   "white cells"
+  ],
+  "2": [
+   "keflex",
+   "cephalexin"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#UTI",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

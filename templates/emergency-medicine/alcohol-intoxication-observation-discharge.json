@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "alcohol-intoxication-observation-discharge",
+ "name": "Alcohol Intoxication Observation and Discharge",
+ "trigger": "insert alcohol intoxication observation and discharge",
+ "section": "plan",
+ "body": "Patient observed in the emergency department. [Patient maintained their airway, metabolized to sobriety, and is no longer altered./Patient remains clinically intoxicated.] [No signs or symptoms of alcohol withdrawal while in the emergency department./Patient developed signs of alcohol withdrawal while in the emergency department.] [Exam prior to discharge shows no evidence of Wernicke's encephalopathy./Exam concerning for Wernicke's encephalopathy.] Safe ride home was arranged with [ride provider]. Patient was offered transfer to a rehab facility and [declined/accepted].",
+ "field_hints": {
+  "3": [
+   "ride home with",
+   "picked up by",
+   "safe ride"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Alcohol_intoxication_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

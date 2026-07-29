@@ -4,7 +4,7 @@
  "name": "Penetrating Extremity Trauma MDM",
  "trigger": "insert penetrating extremity trauma mdm",
  "section": "assessment",
- "body": "Given history, exam, and workup, low suspicion for emergent neurovascular or orthopedic complications of gunshot wound to extremity such as compartment syndrome, large vascular injury, hemorrhagic shock, penetrating nerve injury, fracture. No evidence of intraabdominal or intrathoracic involvement of GSW.",
+ "body": "Given history, exam, and workup, low suspicion for emergent neurovascular or orthopedic complications of [gunshot wound/stab wound/penetrating injury] to extremity such as compartment syndrome, large vascular injury, hemorrhagic shock, penetrating nerve injury, or fracture. No evidence of intraabdominal or intrathoracic involvement of the wound.",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Extremity_Penetrating_Trauma_MDM",

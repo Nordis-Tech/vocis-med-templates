@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "id": "fracture-open-mdm",
+ "name": "Fracture (Open) MDM",
+ "trigger": "insert open fracture mdm",
+ "section": "assessment",
+ "body": "The Pt presents with an acute open [fracture location] fracture after [mechanism of injury]. [The Pt is otherwise neurovascularly intact without evidence of compartment syndrome or hemodynamic instability./There is concern for neurovascular injury, compartment syndrome, or hemodynamic instability.] [Patient received empiric Ancef./Empiric antibiotics ordered.] [Orthopedics consulted; fracture reduced under conscious sedation and splinted with plan to admit for likely orthopedic operation./Orthopedics consulted with plan to admit for operative management.]",
+ "field_hints": {
+  "0": [
+   "open fracture",
+   "fracture of"
+  ],
+  "1": [
+   "fell",
+   "fall",
+   "mechanism"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Fracture_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

@@ -4,7 +4,7 @@
  "name": "Psychiatric Evaluation MDM",
  "trigger": "insert psychiatric evaluation mdm",
  "section": "assessment",
- "body": "This patient presents with symptoms consistent with an underlying psychiatric disorder, most likely [likely diagnosis]. Presentation not consistent with acute organic causes to include delirium, dementia or drug induced disorders (acute ingestions or withdrawal; no evidence of toxidrome). Given the H&P, I suspect this patient is [suicidal/homicidal/gravely disabled] and patient was placed on 5150. Psychiatry was consulted and continued patient's hold. Patient was medically cleared and transferred to psychiatric care.",
+ "body": "This patient presents with symptoms consistent with an underlying psychiatric disorder, most likely [likely diagnosis]. Presentation not consistent with acute organic causes to include delirium, dementia or drug induced disorders (acute ingestions or withdrawal; no evidence of toxidrome). Given the H&P, I suspect this patient is [suicidal/homicidal/gravely disabled]. [Patient was placed on a 5150 hold./Patient did not meet criteria for an involuntary hold.] [Psychiatry was consulted and continued patient's hold./Psychiatry was consulted and discontinued the hold.] [Patient was medically cleared and transferred to psychiatric care./Patient remains in the ED pending psychiatric placement.]",
  "field_hints": {
   "0": [
    "most likely",

@@ -4,24 +4,7 @@
  "name": "Toxic Ingestion (Peds) MDM",
  "trigger": "insert toxic ingestion mdm",
  "section": "assessment",
- "body": "[age] y/o patient ingested [quantity and ingested object] approximately [time since ingestion] [minutes/hours] ago. Patient is [non-toxic/toxic] appearing. Core temperature is normal. No evidence of tachycardia, bradycardia, tachypnea or bradypnea. Pupils are normal in size. Skin is normal; not dry or diaphoretic. No evidence of lethargy, or agitation. Bowel sounds are normal. Offending agent was removed. Poison control contacted. Activated charcoal given. Labs including cbc, bmp, VBG, urine tox, salicylate, acetaminophen and lactate were normal. EKG is normal and without evidence of QTc or QRS prolongation. [Patient was admitted for further observation/Patient was discharged home after being observed for 4-6 hours in the department; will D\\/C home with close PMD follow up].",
- "field_hints": {
-  "0": [
-   "year old",
-   "years old"
-  ],
-  "1": [
-   "swallowed",
-   "ingested",
-   "took",
-   "tablets"
-  ],
-  "2": [
-   "hours ago",
-   "minutes ago",
-   "ago"
-  ]
- },
+ "body": "Patient presenting after reported ingestion. Patient is [non-toxic/toxic] appearing. [No evidence of toxidrome: core temperature normal, no tachycardia or bradycardia, no tachypnea or bradypnea, pupils normal in size, skin neither dry nor diaphoretic, no lethargy or agitation, and normal bowel sounds./Exam notable for features concerning for toxidrome.] [Labs including cbc, bmp, VBG, urine tox, salicylate, acetaminophen and lactate were normal./Lab abnormalities noted and addressed.] [EKG is normal and without evidence of QTc or QRS prolongation./EKG abnormalities noted and addressed.]",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Toxic_Ingestion",

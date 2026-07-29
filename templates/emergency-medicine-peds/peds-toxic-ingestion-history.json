@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "id": "peds-toxic-ingestion-history",
+ "name": "Toxic Ingestion History (Peds)",
+ "trigger": "insert toxic ingestion history",
+ "section": "subjective",
+ "body": "[age] y/o patient ingested [quantity and ingested object] approximately [time since ingestion] [minutes/hours] ago.",
+ "field_hints": {
+  "0": [
+   "year old",
+   "years old"
+  ],
+  "1": [
+   "swallowed",
+   "ingested",
+   "took",
+   "tablets"
+  ],
+  "2": [
+   "hours ago",
+   "minutes ago",
+   "ago"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Toxic_Ingestion",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

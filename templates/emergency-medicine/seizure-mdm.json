@@ -4,21 +4,12 @@
  "name": "Seizure MDM",
  "trigger": "insert seizure mdm",
  "section": "assessment",
- "body": "This patient presents with symptoms consistent with acute seizure, most likely due to [suspected etiology]. I considered, but think less likely, secondary etiologies of epileptic seizures to include drug / toxin etiologies (ETOH, stimulants, medication side effects), metabolic disturbances (glucose, Na), acute CNS infections (meningitis, encephalitis, abscess), ICH / tumor / CVA. Presentation not consistent with impact seizure related to head trauma. Patient with no signs of trauma from the seizure. The post-ictal state resolved prior to discharge and the patient had returned to neurological baseline. Patient was loaded with Keppra [Keppra dose] in the ED and discharged with a prescription for Nayzilam [Nayzilam dose]. DMV was notified to remove patient's licence, patient was given strict seizure precautions. Patient to follow up with PMD.",
+ "body": "This patient presents with symptoms consistent with acute seizure, most likely due to [suspected etiology]. I considered, but think less likely, secondary etiologies of epileptic seizures to include drug / toxin etiologies (ETOH, stimulants, medication side effects), metabolic disturbances (glucose, Na), acute CNS infections (meningitis, encephalitis, abscess), ICH / tumor / CVA. Presentation not consistent with impact seizure related to head trauma. [Patient with no signs of trauma from the seizure./Patient with minor injuries from the seizure, addressed in the ED.] [The post-ictal state resolved and the patient returned to neurological baseline./Patient not yet back to neurological baseline.]",
  "field_hints": {
   "0": [
    "due to",
    "secondary to",
    "provoked by"
-  ],
-  "1": [
-   "keppra",
-   "loaded with",
-   "levetiracetam"
-  ],
-  "2": [
-   "nayzilam",
-   "midazolam"
   ]
  },
  "source": {

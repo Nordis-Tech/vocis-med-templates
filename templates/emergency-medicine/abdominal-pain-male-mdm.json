@@ -4,7 +4,7 @@
  "name": "Abdominal Pain (Male) MDM",
  "trigger": "insert abdominal pain male mdm",
  "section": "assessment",
- "body": "Abdominal exam without peritoneal signs. No evidence of acute abdomen at this time. Well appearing. Given work up, low suspicion for acute hepatobiliary disease (including acute cholecystitis or cholangitis), acute pancreatitis (neg lipase), PUD (including gastric perforation), acute infectious processes (pneumonia, hepatitis, pyelonephritis), acute appendicitis, vascular catastrophe, bowel obstruction, viscus perforation, or testicular torsion, diverticulitis. Presentation not consistent with other acute, emergent causes of abdominal pain at this time.",
+ "body": "[Abdominal exam without peritoneal signs./Abdominal exam with peritoneal signs.] [Well appearing./Ill appearing.] No evidence of acute abdomen at this time. Given work up, low suspicion for acute hepatobiliary disease (including acute cholecystitis or cholangitis), acute pancreatitis (neg lipase), PUD (including gastric perforation), acute infectious processes (pneumonia, hepatitis, pyelonephritis), acute appendicitis, vascular catastrophe, bowel obstruction, viscus perforation, testicular torsion, or diverticulitis. Presentation not consistent with other acute, emergent causes of abdominal pain at this time.",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Abdominal_pain_M_MDM",

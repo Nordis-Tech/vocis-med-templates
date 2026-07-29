@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "peds-acute-gastroenteritis-return-precautions",
+ "name": "Acute Gastroenteritis Return Precautions (Peds)",
+ "trigger": "insert peds gastroenteritis return precautions",
+ "section": "plan",
+ "body": "Despite the low likelihood, I did inform them about the chances of early appendicitis and symptoms to look out for (e.g., RLQ pain, return of symptoms, vomiting) and to promptly return to the ED should this occur. They were also told to come back if the patient shows signs of dehydration (decreased urine, darker urine, no tears) or cannot tolerate POs. They acknowledge understanding and agreement with the plan and will also follow up with a PMD within one week.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Acute_Gastroenteritis",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

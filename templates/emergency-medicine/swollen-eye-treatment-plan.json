@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "swollen-eye-treatment-plan",
+ "name": "Swollen Eye Treatment Plan",
+ "trigger": "insert swollen eye treatment plan",
+ "section": "plan",
+ "body": "[Will treat empirically with antibiotics and antihistamines./Will treat empirically with antihistamines./Will treat empirically with antibiotics.] Discussed need for outpatient follow-up and return precautions for signs/symptoms of orbital cellulitis or anaphylaxis.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Swollen_Eye_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

@@ -4,7 +4,7 @@
  "name": "Constipation (Peds) MDM",
  "trigger": "insert peds constipation mdm",
  "section": "assessment",
- "body": "[age] y/o patient presenting with hard stools for [number of days] days. Stools are nonbloody and appears to be related to diet ([dietary factors]). I have very low suspicion for SBO, volvulus, cystic fibrosis, or Hirschsprung disease. Family was given tips to improve diet such as increasing water intake, increasing fiber and the 4 \"P\" diet (pears, plums, peaches, and prunes). Patient also given Rx for Miralax and the family was informed on how to use it. Family were given return precautions and told to f/u with PMD.",
+ "body": "[age] y/o patient presenting with hard stools for [number of days] days. [Stools are nonbloody./Blood in stools reported.] Appears to be related to diet. [dietary factors] I have very low suspicion for SBO, volvulus, cystic fibrosis, or Hirschsprung disease.",
  "field_hints": {
   "0": [
    "year old",
@@ -14,7 +14,7 @@
    "days of",
    "day history"
   ],
-  "2": [
+  "3": [
    "diet",
    "low fiber",
    "milk",

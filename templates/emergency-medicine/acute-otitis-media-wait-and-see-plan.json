@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "acute-otitis-media-wait-and-see-plan",
+ "name": "Acute Otitis Media Wait-and-See Prescription Plan",
+ "trigger": "insert otitis media wait and see plan",
+ "section": "plan",
+ "body": "Will give wait and see prescription for amoxicillin. If symptoms worsen or persist for 48-72 hours then patient to fill the prescription. Cautious return precautions discussed with full understanding.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Acute_Otitis_media_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

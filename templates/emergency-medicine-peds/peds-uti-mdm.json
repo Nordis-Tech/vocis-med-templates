@@ -4,7 +4,7 @@
  "name": "UTI (Peds) MDM",
  "trigger": "insert peds uti mdm",
  "section": "assessment",
- "body": "[age] y/o patient presenting with fever and malaise concerning for UTI. Patient is UTD on immunizations, otherwise healthy, not immunocompromised. Patient is [circumcised/uncircumcised]. Patient is extremely well appearing, mentating well, at baseline per parents, lucid and without meningeal signs. Nonfocal neuro exam with low suspicion for CNS infection. No respiratory distress with low suspicion for pneumonia. No abdominal pain and benign abdominal exam with low suspicion for atypical appendicitis. No overt findings for vulvovaginitis. UA with WBC, leuk esterase, nitrites and bacteria. Urine culture was sent. Will treat with Keflex. Tolerating PO including juice and crackers in ED. Cautious return precautions discussed w/ full understanding. Prompt follow up with primary care physician discussed. Appendicitis return precautions discussed.",
+ "body": "[age] y/o patient presenting with fever and malaise concerning for UTI. [Patient is UTD on immunizations, otherwise healthy, not immunocompromised./Patient is not UTD on immunizations.] Patient is [circumcised/uncircumcised]. [Patient is extremely well appearing, mentating well, at baseline per parents, lucid and without meningeal signs./Patient is ill appearing.] Nonfocal neuro exam with low suspicion for CNS infection. No respiratory distress with low suspicion for pneumonia. No abdominal pain and benign abdominal exam with low suspicion for atypical appendicitis. No overt findings for vulvovaginitis.",
  "field_hints": {
   "0": [
    "year old",

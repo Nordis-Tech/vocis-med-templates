@@ -4,7 +4,7 @@
  "name": "Urinary Retention (Male) MDM",
  "trigger": "insert urinary retention mdm",
  "section": "assessment",
- "body": "Patient presents with urinary retention for [number of days] days. Patient has a history of BPH which is the likely cause, foley placed and patient pain was relieved. Considered other etiologies but given history, exam and workup have low suspicion for cauda equina, infectious etiology (pyelonephritis or cystitis), constipation induced retention, intraabdominal mass, trauma, nephrolithiasis, urolithiasis, drug reaction. Urology was consulted and patient will follow up with them for trial of void. Patient prescribed flomax.",
+ "body": "Patient presents with urinary retention for [number of days] days. [Patient has a history of BPH, which is the likely cause./No known history of BPH.] Considered other etiologies but given history, exam and workup have low suspicion for cauda equina, infectious etiology (pyelonephritis or cystitis), constipation induced retention, intraabdominal mass, trauma, nephrolithiasis, urolithiasis, drug reaction.",
  "field_hints": {
   "0": [
    "days",

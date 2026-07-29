@@ -1,0 +1,20 @@
+{
+ "schema_version": 1,
+ "id": "alcohol-withdrawal-disposition",
+ "name": "Alcohol Withdrawal Disposition",
+ "trigger": "insert alcohol withdrawal disposition",
+ "section": "plan",
+ "body": "[Patient was treated with benzodiazepines here and alcohol withdrawal resolved at time of discharge./Patient was persistently in withdrawal despite multiple repeated doses of benzodiazepines; plan to admit patient for alcohol withdrawal./Patient devolved; plan to admit patient to the ICU.] [Patient had a withdrawal seizure./Patient had delirium tremens./Patient had alcoholic hallucinosis.] [Patient plans to continue drinking./Patient plans to start rehab at an inpatient facility.]",
+ "field_hints": {
+  "1": [
+   "dts"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Alcohol_withdrawal_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

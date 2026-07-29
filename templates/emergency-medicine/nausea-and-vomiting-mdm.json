@@ -4,7 +4,7 @@
  "name": "Nausea And Vomiting MDM",
  "trigger": "insert nausea vomiting mdm",
  "section": "assessment",
- "body": "This patient with nausea and vomiting which is likely secondary to [benign infectious cause/cannabis hyperemesis syndrome/gastroparesis]. Considered but low risk for SBO (normal BM, passing flatus, no abdominal surgeries), no signs of DKA in labs. Patient BMP with normal electrolytes and no sign of dehydration causing prerenal AKI. Low suspicion for gastric or esophageal dysmotility as cause. Patient with no chest pain, unremarkable EKG so low suspicion for ACS. Based on history, exam, and work up low suspicion for pancreatitis, appendicitis, biliary pathology, or other emergent problem. Patient given zofran and tolerated PO here. Patient to be discharged with zofran and to follow up with PMD.",
+ "body": "This patient with nausea and vomiting which is likely secondary to [benign infectious cause/cannabis hyperemesis syndrome/gastroparesis]. Considered but low risk for SBO (normal BM, passing flatus, no abdominal surgeries) and DKA (no signs in labs). [BMP with normal electrolytes and no sign of dehydration causing prerenal AKI./BMP with abnormalities as noted in labs.] Low suspicion for gastric or esophageal dysmotility as cause. Low suspicion for ACS given no chest pain and unremarkable EKG. Based on history, exam, and work up low suspicion for pancreatitis, appendicitis, biliary pathology, or other emergent problem. [Patient given zofran and tolerated PO in the department./Patient given zofran but did not tolerate PO in the department.] [Patient to be discharged with zofran and to follow up with PMD./Patient to be observed further given ongoing symptoms.]",
  "field_hints": {
   "0": [
    "gastroenteritis",

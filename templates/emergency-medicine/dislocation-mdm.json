@@ -4,7 +4,7 @@
  "name": "Dislocation MDM",
  "trigger": "insert dislocation mdm",
  "section": "assessment",
- "body": "The Pt presents with acute [joint] pain after [mechanism of injury] with evidence of [joint] dislocation on XR. The Pt is otherwise well appearing without concurrent Fx, overt ligamentous tear, neurovascular injury, or compartment syndrome. [joint] was reduced at bedside with conscious sedation and post reduction Xray shows successful reduction. Patient pain was controlled and patient discharged with ortho follow up.",
+ "body": "The Pt presents with acute [joint] pain after [mechanism of injury] with evidence of [joint] dislocation on XR. [The Pt is otherwise well appearing without concurrent Fx, overt ligamentous tear, neurovascular injury, or compartment syndrome./There is concern for concurrent Fx, ligamentous tear, neurovascular injury, or compartment syndrome.]",
  "field_hints": {
   "0": [
    "shoulder",

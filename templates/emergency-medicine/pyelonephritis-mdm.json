@@ -4,9 +4,9 @@
  "name": "Pyelonephritis MDM",
  "trigger": "insert pyelonephritis mdm",
  "section": "assessment",
- "body": "Patient presenting with flank/back pain and fever. Differential included UTI, pyelonephritis, diverticulitis, nephrolithiasis, appendicitis, cholangitis. Also considered but less likely given history and physical exam included constipation, bowel perforation, gastritis, pancreatitis, mesenteric ischemia, genital torsion. Patient febrile and given tylenol and normal saline bolus. Given ceftriaxone and prescribed [cefdinir/keflex]. Follow up with PMD this week. Return precautions given.",
+ "body": "Patient presenting with flank/back pain and fever. Differential included UTI, pyelonephritis, diverticulitis, nephrolithiasis, appendicitis, cholangitis. Also considered but less likely given history and physical exam: constipation, bowel perforation, gastritis, pancreatitis, mesenteric ischemia, genital torsion. [Patient febrile and given tylenol and normal saline bolus./Patient afebrile in the ED.] [Given ceftriaxone and prescribed cefdinir./Given ceftriaxone and prescribed Keflex.] [Will follow up with PMD this week; return precautions given./Patient admitted for IV antibiotics.]",
  "field_hints": {
-  "0": [
+  "1": [
    "cephalexin",
    "omnicef"
   ]

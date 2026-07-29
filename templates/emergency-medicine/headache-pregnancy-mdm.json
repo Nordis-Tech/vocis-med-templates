@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "headache-pregnancy-mdm",
+ "name": "Headache Pregnancy Addendum",
+ "trigger": "insert headache pregnancy addendum",
+ "section": "assessment",
+ "body": "Patient is normotensive with no proteinuria, LFT abnormalities, or anemia so doubt preeclampsia or HELLP. Considered, but think unlikely, CVT given no cranial nerve deficits, blurry vision, or diplopia.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Headache_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

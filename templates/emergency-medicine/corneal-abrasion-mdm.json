@@ -4,7 +4,7 @@
  "name": "Corneal Abrasion MDM",
  "trigger": "insert corneal abrasion mdm",
  "section": "assessment",
- "body": "The Pt presents with [eye complaint] likely due to a corneal abrasion seen on fluorescein staining of eye. The Pt is otherwise well-appearing without evidence of retained foreign body, corneal ulcer, globe rupture, or superimposed infection. Prescribed antibiotics and instructed the Pt to follow up closely with ophthalmology and avoid wearing contacts.",
+ "body": "The Pt presents with [eye complaint] likely due to a corneal abrasion seen on fluorescein staining of eye. The Pt is otherwise well-appearing without evidence of retained foreign body, corneal ulcer, globe rupture, or superimposed infection. [Prescribed antibiotics and instructed the Pt to follow up closely with ophthalmology and avoid wearing contacts./No antibiotics indicated; Pt instructed to follow up with ophthalmology.]",
  "field_hints": {
   "0": [
    "eye pain",

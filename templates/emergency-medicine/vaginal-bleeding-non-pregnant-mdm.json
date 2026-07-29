@@ -4,7 +4,7 @@
  "name": "Vaginal Bleeding (Non-pregnant) MDM",
  "trigger": "insert vaginal bleeding mdm",
  "section": "assessment",
- "body": "Patient presents with vaginal bleeding likely secondary to fibroids or other non-emergent cause of abnormal uterine bleeding such as anovulatory cycle. Based on History, Exam, and ED Workup patient's presentation not consistent with ectopic pregnancy, molar pregnancy, life-threatening coagulopathy, trauma, serious bacterial infection. Patient given [provera taper/OCPs] and will follow up with OBGYN.",
+ "body": "Patient presents with vaginal bleeding likely secondary to fibroids or other non-emergent cause of abnormal uterine bleeding such as anovulatory cycle. Based on History, Exam, and ED Workup patient's presentation not consistent with ectopic pregnancy, molar pregnancy, life-threatening coagulopathy, trauma, serious bacterial infection. [Patient given a provera taper and will follow up with OBGYN./Patient given OCPs and will follow up with OBGYN./Patient will follow up with OBGYN without new medication.]",
  "field_hints": {
   "0": [
    "birth control",

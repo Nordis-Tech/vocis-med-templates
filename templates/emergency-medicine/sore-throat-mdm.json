@@ -4,7 +4,7 @@
  "name": "Sore Throat MDM",
  "trigger": "insert sore throat mdm",
  "section": "assessment",
- "body": "No history of immunocompromise. Nontoxic appearance. Patient euvolemic with no trismus. No airway compromise. No change in voice, exudates, enlarged lymph nodes. Able to tolerate PO. Given History and Exam I have low suspicion for this presentation being caused by PTA, RPA, Ludwig's angina, Epiglottitis or Bacterial Tracheitis, EBV, acute HIV, or Strep throat.",
+ "body": "[No history of immunocompromise./History of immunocompromise.] [Nontoxic appearance./Toxic appearance.] [Patient euvolemic./Patient appears dehydrated.] [No trismus./Trismus present.] [No airway compromise./Signs of airway compromise.] [No change in voice, exudates, or enlarged lymph nodes./Voice change, exudates, or enlarged lymph nodes present.] [Able to tolerate PO./Unable to tolerate PO.] Given history and exam I have low suspicion for this presentation being caused by PTA, RPA, Ludwig's angina, epiglottitis or bacterial tracheitis, EBV, acute HIV, or strep throat.",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Sore_throat_MDM",

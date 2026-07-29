@@ -4,7 +4,7 @@
  "name": "Epistaxis (Discharge) MDM",
  "trigger": "insert epistaxis discharge mdm",
  "section": "assessment",
- "body": "This [age] patient presents with likely anterior epistaxis, which appears to have resolved. There are no risk factors for bleeding disorders and the patient is hemodynamically stable. No evidence of anemia. Patient discharged with nasal gel.",
+ "body": "This [age] patient presents with likely anterior epistaxis, which appears to have resolved. [There are no risk factors for bleeding disorders./The patient has risk factors for bleeding disorders.] [The patient is hemodynamically stable./The patient is hemodynamically unstable.] [No evidence of anemia./Anemia noted on labs.] [Patient discharged with nasal gel./Patient discharged home.]",
  "field_hints": {
   "0": [
    "year old",

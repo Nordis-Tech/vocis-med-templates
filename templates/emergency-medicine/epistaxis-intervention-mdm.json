@@ -4,7 +4,7 @@
  "name": "Epistaxis (Intervention) MDM",
  "trigger": "insert epistaxis intervention mdm",
  "section": "assessment",
- "body": "This [age] patient [on anticoagulant/not on anticoagulant] presents with active epistaxis. The patient is hemodynamically stable without evidence of symptomatic anemia. Placed direct pressure, used oxymetazoline, packed with TXA, placed a rhino-rocket. Could not control bleeding despite all measures above so ENT consulted.",
+ "body": "This [age] patient [on anticoagulant/not on anticoagulant] presents with active epistaxis. [The patient is hemodynamically stable without evidence of symptomatic anemia./The patient has evidence of hemodynamic instability or symptomatic anemia.] [interventions performed] [Bleeding controlled with the measures above./Could not control bleeding despite the measures above so ENT consulted.]",
  "field_hints": {
   "0": [
    "year old",
@@ -15,6 +15,12 @@
    "eliquis",
    "warfarin",
    "xarelto"
+  ],
+  "3": [
+   "direct pressure",
+   "oxymetazoline",
+   "packed",
+   "rhino rocket"
   ]
  },
  "source": {

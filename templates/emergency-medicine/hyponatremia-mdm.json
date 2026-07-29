@@ -4,7 +4,7 @@
  "name": "Hyponatremia MDM",
  "trigger": "insert hyponatremia mdm",
  "section": "assessment",
- "body": "Patient found to be hyponatremic to [sodium level]. Patient mentating normally. Patient not hypovolemic so doubt extra renal losses such as GI losses, burns, 3rd spacing, or diuretic use. Labs are not consistent with adrenal insufficiency. Patient euvolemic on exam so likely cause is SIADH. Patient not hypervolemic on exam with no history of CHF, cirrhosis, nephrotic syndrome, no acute renal failure.",
+ "body": "Patient found to be hyponatremic to [sodium level]. [Patient mentating normally./Patient with altered mentation.] [Labs are not consistent with adrenal insufficiency./Adrenal insufficiency has not been excluded.] [Patient euvolemic on exam so likely cause is SIADH./Patient hypovolemic on exam so likely etiology is extra renal losses such as GI losses, burns, 3rd spacing, or diuretic use./Patient hypervolemic on exam with likely etiology CHF, cirrhosis, nephrotic syndrome, or acute renal failure.]",
  "field_hints": {
   "0": [
    "sodium of",

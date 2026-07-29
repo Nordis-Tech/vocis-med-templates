@@ -4,9 +4,13 @@
  "name": "Renal Failure MDM",
  "trigger": "insert renal failure mdm",
  "section": "assessment",
- "body": "Patient presents with renal failure with uncertain cause but likely due to longstanding DM/HTN. Patient not taking any nephrotoxic medications. UA was remarkable for [UA findings]. Renal ultrasound ordered, urine lytes sent off. There is no indication for emergent dialysis as patient is mentating normally with normal electrolytes and no hypoxemia from pulmonary edema. Patient admitted to medicine for further work up and possible initiation of hemodialysis.",
+ "body": "Patient presents with renal failure, likely due to [suspected etiology]. [Patient not taking any nephrotoxic medications./Patient takes potentially nephrotoxic medications.] UA was remarkable for [UA findings]. [Renal ultrasound ordered, urine lytes sent off./Renal ultrasound and urine lytes deferred to inpatient team.] There is no indication for emergent dialysis as patient is mentating normally with normal electrolytes and no hypoxemia from pulmonary edema. [Patient admitted to medicine for further work up and possible initiation of hemodialysis./Patient discharged with close nephrology follow up.]",
  "field_hints": {
   "0": [
+   "due to",
+   "secondary to"
+  ],
+  "2": [
    "urinalysis",
    "ua showed",
    "urine"

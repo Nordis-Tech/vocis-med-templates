@@ -4,7 +4,7 @@
  "name": "Bradycardia (Discharge) MDM",
  "trigger": "insert bradycardia mdm",
  "section": "assessment",
- "body": "The patient is suffering from bradycardia without concerning signs of instability on exam such as altered mental status, hypotension, evidence of cardiac end organ dysfunction, or acute heart failure. Possible causes include sick sinus syndrome, vasovagal. Considered but low risk for any emergent causes including unstable heart block (ekg with no signs of Mobitz II, complete heart block), right coronary artery myocardial infarction (neg trop, non STEMI, no chest pain), infection (afebrile, no leukocytosis, no recent illness), hypothyroidism, hyperkalemia, hypoglycemia, dehydration, or intoxication (beta blockade, calcium channel blockade, clonidine, digoxin, opiates, alcohol or other).",
+ "body": "[The patient is suffering from bradycardia without concerning signs of instability on exam such as altered mental status, hypotension, evidence of cardiac end organ dysfunction, or acute heart failure./The patient is suffering from bradycardia with concerning signs of instability on exam.] Possible causes include sick sinus syndrome, vasovagal. Considered but low risk for any emergent causes including unstable heart block (ekg with no signs of Mobitz II, complete heart block), right coronary artery myocardial infarction (neg trop, non STEMI, no chest pain), infection (afebrile, no leukocytosis, no recent illness), hypothyroidism, hyperkalemia, hypoglycemia, dehydration, or intoxication (beta blockade, calcium channel blockade, clonidine, digoxin, opiates, alcohol or other).",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Bradycardia_-_dicharge_MDM",

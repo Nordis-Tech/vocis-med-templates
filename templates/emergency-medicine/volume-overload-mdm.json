@@ -4,7 +4,7 @@
  "name": "Volume Overload MDM",
  "trigger": "insert volume overload mdm",
  "section": "assessment",
- "body": "Patient presents for swelling and shortness of breath and found to be volume overloaded on exam likely secondary to [renal failure/heart failure/nephrotic syndrome/cirrhosis] based on history, exam, and work up. Patient was [given lasix/given lasix, nephrology consulted and patient was dialyzed]. Patient admitted for volume overload.",
+ "body": "Patient presents for swelling and shortness of breath and found to be volume overloaded on exam likely secondary to [renal failure/heart failure/nephrotic syndrome/cirrhosis] based on history, exam, and work up. [Patient was given lasix./Patient was given lasix, nephrology was consulted, and patient was dialyzed.] [Patient admitted for volume overload./Patient discharged after diuresis.]",
  "field_hints": {
   "1": [
    "furosemide",

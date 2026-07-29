@@ -4,13 +4,13 @@
  "name": "Sore Throat (Peds) MDM",
  "trigger": "insert peds sore throat mdm",
  "section": "assessment",
- "body": "[age] y/o patient presenting with sore throat. Vitals within normal limits. Unlikely strep throat: No LAD, cough present, afebrile, no pharyngeal exudate. Unlikely EBV/Mono: No prolonged course, no posterior LAD, no splenomegaly. No peritonsillar abscess: No LAD, no hot potato voice, no uvular displacement, no redness or swelling in tonsillar area, afebrile. No retropharyngeal abscess: No neck pain with movement, no dysphagia, no LAD, no croup like cough, afebrile. No obstructive processes such as obstructive goiter or Ludwig's angina. Patient was given appropriate [analgesia/analgesia and dexamethasone]. Will DC home with PMD follow up and strict ED return precautions.",
+ "body": "[age] y/o patient presenting with sore throat. [Vitals within normal limits./Vital sign abnormalities noted and addressed.] Unlikely strep throat: No LAD, cough present, afebrile, no pharyngeal exudate. Unlikely EBV/Mono: No prolonged course, no posterior LAD, no splenomegaly. No peritonsillar abscess: No LAD, no hot potato voice, no uvular displacement, no redness or swelling in tonsillar area, afebrile. No retropharyngeal abscess: No neck pain with movement, no dysphagia, no LAD, no croup like cough, afebrile. No obstructive processes such as obstructive goiter or Ludwig's angina. [Patient was given appropriate analgesia./Patient was given appropriate analgesia and dexamethasone.] [Will DC home with PMD follow up and strict ED return precautions./Will observe in the ED pending improvement prior to disposition.]",
  "field_hints": {
   "0": [
    "year old",
    "years old"
   ],
-  "1": [
+  "2": [
    "tylenol",
    "motrin",
    "decadron",

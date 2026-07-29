@@ -1,0 +1,23 @@
+{
+ "schema_version": 1,
+ "id": "dislocation-reduction",
+ "name": "Dislocation Reduction Procedure",
+ "trigger": "insert dislocation reduction",
+ "section": "plan",
+ "body": "The [joint] dislocation was reduced at bedside [with conscious sedation/without sedation]. [Post reduction XR shows successful reduction./Post reduction XR shows persistent dislocation.]",
+ "field_hints": {
+  "0": [
+   "shoulder",
+   "hip",
+   "elbow",
+   "finger"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Dislocation_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

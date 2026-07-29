@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "dental-pain-discharge",
+ "name": "Dental Pain Discharge and Counseling",
+ "trigger": "insert dental pain discharge",
+ "section": "plan",
+ "body": "Patient discharged home and will follow up with dentist. Discussed return precautions for odontogenic infections and other dental pain emergencies. Will provide dental clinic list.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Dental_Pain_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

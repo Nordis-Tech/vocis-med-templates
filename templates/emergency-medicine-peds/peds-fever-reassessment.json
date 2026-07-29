@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "peds-fever-reassessment",
+ "name": "Fever Reassessment And Antipyretic Counseling (Peds)",
+ "trigger": "insert peds fever reassessment",
+ "section": "plan",
+ "body": "[Fever resolved with antipyretic./Fever persists despite antipyretic.] [Patient now consolable and well appearing in ED, tolerating PO and appears well hydrated./Patient remains fussy or with reduced PO intake.] Discussed alternating tylenol and ibuprofen as directed over the counter for antipyresis.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Fever",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

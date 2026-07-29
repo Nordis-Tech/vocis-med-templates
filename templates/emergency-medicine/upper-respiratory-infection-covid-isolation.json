@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "upper-respiratory-infection-covid-isolation",
+ "name": "Upper Respiratory Infection COVID Test and Isolation",
+ "trigger": "insert covid test and isolation",
+ "section": "plan",
+ "body": "[COVID test sent and results pending./COVID test negative./COVID test positive.] [Patient told to self-isolate at home until symptoms subside for 72 hours, and that they will be called with the COVID results./Patient told to self-isolate at home until symptoms subside for 72 hours.]",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#URI_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

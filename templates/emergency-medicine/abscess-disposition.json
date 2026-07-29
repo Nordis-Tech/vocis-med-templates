@@ -1,0 +1,23 @@
+{
+ "schema_version": 1,
+ "id": "abscess-disposition",
+ "name": "Abscess Disposition",
+ "trigger": "insert abscess disposition",
+ "section": "plan",
+ "body": "Patient to be discharged home with [discharge antibiotics] and follow up with their PMD.",
+ "field_hints": {
+  "0": [
+   "bactrim",
+   "keflex",
+   "antibiotics",
+   "discharged with"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Abscess_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

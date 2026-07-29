@@ -4,7 +4,7 @@
  "name": "Acute Diarrhea MDM",
  "trigger": "insert acute diarrhea mdm",
  "section": "assessment",
- "body": "This patient presents with non bloody diarrhea consistent with likely viral enteritis. Doubt invasive bacteria causing diarrhea such as C diff (no recent antibiotics), shiga toxin (non bloody). No recent travel. Patient is not immunocompromised. Diarrhea is non bloody so less likely inflammatory bowel disease. Given history, I have low suspicion for giardia or other parasites. Considered, but think unlikely, partial SBO, appendicitis, diverticulitis, other intraabdominal infection. Low suspicion for secondary causes of diarrhea such as hyperadrenergic state, pheo, adrenal crisis, thyrotoxicosis, or sepsis.",
+ "body": "This patient presents with non bloody diarrhea consistent with likely viral enteritis. Doubt invasive bacteria causing diarrhea such as C diff (no recent antibiotics), shiga toxin (non bloody). [No recent travel./Recent travel history noted.] [Patient is not immunocompromised./Patient is immunocompromised.] Diarrhea is non bloody so less likely inflammatory bowel disease. Given history, I have low suspicion for giardia or other parasites. Considered, but think unlikely, partial SBO, appendicitis, diverticulitis, other intraabdominal infection. Low suspicion for secondary causes of diarrhea such as hyperadrenergic state, pheo, adrenal crisis, thyrotoxicosis, or sepsis.",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Acute_Diarrhea_MDM",

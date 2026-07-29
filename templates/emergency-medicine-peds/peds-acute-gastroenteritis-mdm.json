@@ -4,7 +4,7 @@
  "name": "Acute Gastroenteritis (Peds) MDM",
  "trigger": "insert peds gastroenteritis mdm",
  "section": "assessment",
- "body": "Patient with symptoms/signs consistent with acute gastroenteritis. Symptoms have now improved after treatment, without significant signs of ongoing dehydration, and they are able to tolerate fluids and monitoring further as an outpatient. On reexam, the abdomen is reassuring and the presentation is unlikely to represent an acute abdominal process (e.g., appendicitis, intussusception, volvulus). Despite the low likelihood, I did inform them about the chances of early appendicitis and symptoms to look out for (e.g., RLQ pain, return of symptoms, vomiting, etc.) and to promptly return to ED should this occur. They were also told to come back if the patient shows signs of dehydration (decreased urine, darker urine, no tears) or can't tolerate POs. They acknowledge understanding and agreement with the plan and will also follow up with a PMD within one week.",
+ "body": "Patient with symptoms/signs consistent with acute gastroenteritis. [Symptoms have now improved after treatment, without significant signs of ongoing dehydration, and the patient is able to tolerate fluids and further monitoring as an outpatient./Symptoms persist after treatment, with ongoing signs of dehydration or inability to tolerate fluids.] The presentation is unlikely to represent an acute abdominal process (e.g., appendicitis, intussusception, volvulus) given a reassuring abdomen on reexam.",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Acute_Gastroenteritis",

@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "peds-fever-return-precautions",
+ "name": "Fever Return Precautions (Peds)",
+ "trigger": "insert peds fever return precautions",
+ "section": "plan",
+ "body": "Discussed strict return precautions for worsening of symptoms, increased respiratory effort, signs of CNS infection including but not limited to changes in mental status or vomiting, or fever for more than 5 days. Discussed prompt follow up with primary pediatrician in 24-48 hours for recheck or return to ED sooner if concern or if cannot schedule appointment.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Fever",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

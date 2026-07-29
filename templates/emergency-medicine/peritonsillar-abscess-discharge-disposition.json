@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "peritonsillar-abscess-discharge-disposition",
+ "name": "Peritonsillar Abscess Disposition",
+ "trigger": "insert peritonsillar abscess disposition",
+ "section": "plan",
+ "body": "Given that the patient is not immunocompromised, able to tolerate PO, nontoxic appearing, and no signs of trismus or airway compromise, plan to discharge the patient home with [antibiotic].",
+ "field_hints": {
+  "0": [
+   "augmentin",
+   "amoxicillin clavulanate"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#PTA_discharged_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

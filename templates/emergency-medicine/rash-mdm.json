@@ -4,7 +4,7 @@
  "name": "Rash MDM",
  "trigger": "insert rash mdm",
  "section": "assessment",
- "body": "This patient who presents with rash for [duration], consistent with [suspected diagnosis]. History and exam findings not consistent with dangerous etiologies of rash such as SJS/TEN, or secondary dangerous causes such as petechial rashes from thrombocytopenia or rickettsial infections. Rash does not appear urticarial with no signs of anaphylaxis either. Plan at this time is to treat symptomatically, instruct to follow up with PCP or derm PRN.",
+ "body": "This patient presents with rash for [duration], consistent with [suspected diagnosis]. History and exam findings not consistent with dangerous etiologies of rash such as SJS/TEN, or secondary dangerous causes such as petechial rashes from thrombocytopenia or rickettsial infections. Rash does not appear urticarial with no signs of anaphylaxis either. [Plan at this time is to treat symptomatically and follow up with PCP or derm PRN./Plan for further evaluation in the ED prior to disposition.]",
  "field_hints": {
   "0": [
    "days",

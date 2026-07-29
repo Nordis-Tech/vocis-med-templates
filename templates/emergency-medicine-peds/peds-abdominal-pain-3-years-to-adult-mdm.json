@@ -4,13 +4,13 @@
  "name": "Abdominal Pain, 3 Years To Adult (Peds) MDM",
  "trigger": "insert peds child abdominal pain mdm",
  "section": "assessment",
- "body": "[age] y/o child presenting with abdominal pain +/- vomiting and fevers. Vitals are normal, patient is [non-toxic/toxic] appearing. Abdominal exam without peritonitis or distension. No McBurney's tenderness, Murphy's tenderness or flank pain. Unlikely appendicitis, UTI/Pyelo, cholecystitis given reassuring abdominal exam and labs/UA. [Low index of suspicion for gynecological emergencies such as ovarian torsion, TOA or ectopic pregnancy/Low index of suspicion for male genitourinary emergencies such as testicular torsion, paraphimosis, orchitis or epididymitis given reassuring exam and ultrasound findings]. Unlikely DKA given normal POC glucose. Unlikely HSP (no palpable purpura, no joint pains or hematuria). Patient was given appropriate analgesia and passed the PO trial. They will follow up with their PMD and were given strict ED return precautions.",
+ "body": "[age] y/o child presenting with abdominal pain +/- vomiting and fevers. [Vitals are normal and patient is non-toxic appearing./Vitals abnormal or patient toxic appearing.] [Abdominal exam without peritonitis or distension, no McBurney's tenderness, Murphy's tenderness or flank pain./Focal abdominal tenderness, peritonitis, or distension noted on exam.] Unlikely appendicitis, UTI/Pyelo, cholecystitis given reassuring abdominal exam and labs/UA. [Low index of suspicion for gynecological emergencies such as ovarian torsion, TOA or ectopic pregnancy./Low index of suspicion for male genitourinary emergencies such as testicular torsion, paraphimosis, orchitis or epididymitis given reassuring exam and ultrasound findings.] Unlikely DKA given normal POC glucose. Unlikely HSP (no palpable purpura, no joint pains or hematuria). [Patient was given appropriate analgesia and passed the PO trial./Patient did not tolerate the PO trial.] [They will follow up with their PMD and were given strict ED return precautions./Patient will be observed further pending reassessment.]",
  "field_hints": {
   "0": [
    "year old",
    "years old"
   ],
-  "2": [
+  "3": [
    "female",
    "girl",
    "male",

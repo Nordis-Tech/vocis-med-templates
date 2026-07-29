@@ -4,7 +4,7 @@
  "name": "Sexually Transmitted Infection MDM",
  "trigger": "insert sexually transmitted infection mdm",
  "section": "assessment",
- "body": "This patient presents with [dysuria/vaginal discharge/penile discharge] and a history consistent with possible STI. Differential includes simple cystitis, pyelonephritis, epididymitis. Based on history and physical no signs of PID, epididymitis or orchitis, or pyelonephritis at this time. Will send UA and empirically treat for gonorrhea/chlamydia with IM CTX and PO doxycycline.",
+ "body": "This patient presents with [dysuria/vaginal discharge/penile discharge] and a history consistent with possible STI. Differential includes simple cystitis, pyelonephritis, epididymitis. Based on history and physical no signs of PID, epididymitis or orchitis, or pyelonephritis at this time. [Will send UA and empirically treat for gonorrhea\\/chlamydia with IM CTX and PO doxycycline./Will send UA and STI testing; treatment deferred pending results.]",
  "field_hints": {
   "0": [
    "burning with urination",

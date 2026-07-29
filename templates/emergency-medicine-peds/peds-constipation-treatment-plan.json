@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "peds-constipation-treatment-plan",
+ "name": "Constipation Treatment Plan (Peds)",
+ "trigger": "insert peds constipation treatment plan",
+ "section": "plan",
+ "body": "Family was given tips to improve diet such as increasing water intake, increasing fiber and the 4 \"P\" diet (pears, plums, peaches, and prunes). [Patient also given Rx for Miralax and the family was informed on how to use it./No laxative prescription given at this time.] Family was given return precautions and told to f/u with PMD.",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Constipation",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

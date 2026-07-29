@@ -4,7 +4,7 @@
  "name": "Flank Pain MDM",
  "trigger": "insert flank pain mdm",
  "section": "assessment",
- "body": "Patient presents with flank pain likely secondary to renal colic from likely non-obstructed non infected kidney stone. Given history, exam, and work up I have low suspicion for atypical appendicitis, genital torsion, acute cholecystitis, AAA, infected obstructed stone, pyelonephritis, or other emergent intraabdominal pathology. Symptoms and UA indicate no infection. BMP without evidence of AKI. Pain treated in ED with [analgesic given]. Patient appropriate for discharge with outpatient follow-up and [pain medication prescribed] for pain.",
+ "body": "Patient presents with flank pain likely secondary to renal colic from likely non-obstructed non infected kidney stone. Given history, exam, and work up I have low suspicion for atypical appendicitis, genital torsion, acute cholecystitis, AAA, infected obstructed stone, pyelonephritis, or other emergent intraabdominal pathology. Symptoms and UA indicate no infection. BMP without evidence of AKI. [ED pain treatment] [Patient appropriate for discharge with outpatient follow-up./Patient requires further ED management.] [discharge pain medication]",
  "field_hints": {
   "0": [
    "pain controlled with",
@@ -12,7 +12,7 @@
    "morphine",
    "toradol"
   ],
-  "1": [
+  "2": [
    "prescribed",
    "discharged with",
    "sent home with"

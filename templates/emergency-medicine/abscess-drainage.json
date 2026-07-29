@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "abscess-drainage",
+ "name": "Abscess I&D Procedure",
+ "trigger": "insert abscess i and d procedure",
+ "section": "plan",
+ "body": "The abscess was anesthetized with [anesthetic used] and then I&D was performed. [Deloculation was performed./No loculations were encountered.] [Purulence was expressed./No purulence was expressed.]",
+ "field_hints": {
+  "0": [
+   "anesthetized with",
+   "lidocaine"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Abscess_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

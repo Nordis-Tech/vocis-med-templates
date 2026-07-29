@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "dental-pain-treatment-plan",
+ "name": "Dental Pain Treatment Plan",
+ "trigger": "insert dental pain treatment plan",
+ "section": "plan",
+ "body": "Offered patient dental nerve block for pain which patient [accepted/declined]. Instructed patient to continue to treat pain with ibuprofen/acetaminophen until they see a dentist. Defer ABX for dental pain alone with no overt evidence of infection.",
+ "field_hints": {
+  "0": [
+   "agreed",
+   "refused"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Dental_Pain_MDM",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

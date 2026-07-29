@@ -1,0 +1,15 @@
+{
+ "schema_version": 1,
+ "id": "peds-toxic-ingestion-treatment-disposition",
+ "name": "Toxic Ingestion Treatment and Disposition (Peds)",
+ "trigger": "insert toxic ingestion treatment and disposition",
+ "section": "plan",
+ "body": "[Offending agent was removed./Offending agent not recovered.] [Poison control contacted./Poison control contact not indicated.] [Activated charcoal given./Activated charcoal not indicated.] [Patient was admitted for further observation./Patient was discharged home after being observed for 4-6 hours in the department; will D\\/C home with close PMD follow up.]",
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Toxic_Ingestion",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

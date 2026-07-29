@@ -4,9 +4,9 @@
  "name": "Chest Pain MDM",
  "trigger": "insert chest pain mdm",
  "section": "assessment",
- "body": "Exam without evidence of volume overload so doubt heart failure. EKG without signs of active ischemia. Given the timing of pain to ER presentation, [single troponin/delta troponin] was [troponin result] so doubt NSTEMI. Presentation not consistent with acute PE ([Wells low risk/PERC negative]), pneumothorax (not visualized on chest xr), thoracic aortic dissection, pericarditis, tamponade, pneumonia (no infectious symptoms, clear chest xr), myocarditis (no recent illness, neg trop). HEART score: [HEART score] so plan to [admit patient for risk stratification/discharge patient home with PMD follow up].",
+ "body": "Exam without evidence of volume overload so doubt heart failure. [EKG without signs of active ischemia./EKG with ischemic changes.] Given the timing of pain to ER presentation, [single troponin/delta troponin] was [troponin result] so doubt NSTEMI. Presentation not consistent with acute PE ([Wells low risk/PERC negative]), pneumothorax (not visualized on chest xr), thoracic aortic dissection, pericarditis, tamponade, pneumonia (no infectious symptoms, clear chest xr), myocarditis (no recent illness, neg trop). HEART score: [HEART score] so plan to [admit patient for risk stratification/discharge patient home with PMD follow up].",
  "field_hints": {
-  "1": [
+  "2": [
    "troponin",
    "trop"
   ]

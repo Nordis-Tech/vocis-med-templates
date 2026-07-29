@@ -4,7 +4,14 @@
  "name": "Joint Pain MDM",
  "trigger": "insert joint pain mdm",
  "section": "assessment",
- "body": "Patient presents with [joint] joint pain. Given history, exam and workup patient likely has arthritis. I have low suspicion for fracture, dislocation, significant ligamentous injury, septic arthritis, gout flare, new autoimmune arthropathy, or gonococcal arthropathy.",
+ "body": "Patient presents with [joint] joint pain. Given history, exam and workup patient likely has [suspected etiology]. I have low suspicion for fracture, dislocation, significant ligamentous injury, septic arthritis, gout flare, new autoimmune arthropathy, or gonococcal arthropathy.",
+ "field_hints": {
+  "1": [
+   "likely has",
+   "most consistent with",
+   "arthritis"
+  ]
+ },
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#Joint_pain_MDM",

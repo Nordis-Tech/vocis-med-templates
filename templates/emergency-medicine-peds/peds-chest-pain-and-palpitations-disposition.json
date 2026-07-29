@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "id": "peds-chest-pain-and-palpitations-disposition",
+ "name": "Chest Pain And Palpitations Disposition (Peds)",
+ "trigger": "insert peds chest pain disposition",
+ "section": "plan",
+ "body": "[Cardiology was consulted./Cardiology consultation was deferred.] [cardiology recommendation] [Patient will be discharged home with PMD and\\/or cardiology follow up./Patient will be admitted for further cardiac evaluation.]",
+ "field_hints": {
+  "1": [
+   "cardiology recommends",
+   "cards recommend",
+   "recommended"
+  ]
+ },
+ "source": {
+  "name": "WikEM",
+  "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints_(peds)#Chest_Pain/Palpitations",
+  "license": "CC BY-SA 4.0",
+  "modified": true
+ },
+ "created": "2026-07-28"
+}

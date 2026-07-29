@@ -4,15 +4,7 @@
  "name": "STEMI MDM",
  "trigger": "insert stemi mdm",
  "section": "assessment",
- "body": "This patient presents with chest pain and an EKG showing [STEMI/STEMI equivalent (Wellens, de Winter's, Sgarbossa criteria)]. Patient given aspirin. Pain controlled with [analgesic given]. Presentation not consistent with acute thoracic aortic dissection. No evidence of acute ACS complications including cardiogenic shock (2/2 muscle loss or valvular rupture), tachydysrhythmia or electrical conduction disturbance. Patient taken to cath lab.",
- "field_hints": {
-  "1": [
-   "pain controlled with",
-   "given morphine",
-   "given fentanyl",
-   "pain medication"
-  ]
- },
+ "body": "This patient presents with chest pain and an EKG showing [STEMI/STEMI equivalent (Wellens, de Winter's, Sgarbossa criteria)]. [Patient given aspirin./Aspirin not given.] [Pain controlled with analgesia./Pain not controlled with analgesia.] Presentation not consistent with acute thoracic aortic dissection. [No evidence of acute ACS complications including cardiogenic shock, tachydysrhythmia, or electrical conduction disturbance./Evidence of acute ACS complications present.] [Patient taken to cath lab./Patient transferred for emergent cath.]",
  "source": {
   "name": "WikEM",
   "url": "https://wikem.org/wiki/MDM_for_different_chief_complaints#STEMI_MDM",
